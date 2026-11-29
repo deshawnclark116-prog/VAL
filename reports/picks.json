@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-29T01:19:08.014009+00:00",
+  "generated_at": "2026-11-29T10:27:37.310851+00:00",
   "batches": [
     {
       "game": "pick3",
       "name": "Pick 3",
-      "id": 185,
-      "created": "2026-11-28T20:07:53.140389+00:00",
-      "stream": "Night",
+      "id": 188,
+      "created": "2026-11-29T10:27:37.310851+00:00",
+      "stream": "Day",
       "method": "digit_box_v4",
       "picks": [
         {
           "numbers": [
             2,
-            7,
-            9
+            5,
+            7
           ],
           "bonus": null,
           "rank": 1,
@@ -32,9 +32,9 @@
       "baseline": [
         {
           "numbers": [
-            1,
-            6,
-            7
+            0,
+            4,
+            6
           ],
           "bonus": null,
           "play_type": "any_order",
@@ -56,14 +56,14 @@
           "active": null,
           "confirmed": false,
           "log_evidence": {
-            "pooled": 0.5138430627051572,
-            "position": 1.5553655082908475,
-            "session": -4.071799469672342,
-            "echo": -4.926927911500901
+            "pooled": 0.5520537307876169,
+            "position": 1.278497758342108,
+            "session": -4.310492984937476,
+            "echo": -4.871292098246724
           },
           "threshold": 7.272398392570047,
           "epoch": 1,
-          "epoch_draws": 525,
+          "epoch_draws": 526,
           "prewarm_draws": 700,
           "anchor": "2024-01-01",
           "formula_revision": "fixed_epoch_evidence_v1",
@@ -74,38 +74,38 @@
         }
       },
       "target": {
-        "at": "2026-11-29T04:00:00+00:00",
-        "stream": "Night"
+        "at": "2026-11-29T18:59:00+00:00",
+        "stream": "Day"
       },
       "training_latest": {
         "game": "pick3",
-        "at": "2026-11-28T18:59:00+00:00",
-        "stream": "Day",
+        "at": "2026-11-29T04:00:00+00:00",
+        "stream": "Night",
         "numbers": [
+          6,
           1,
-          1,
-          8
+          4
         ],
         "bonus": null,
-        "extra": 6,
-        "source": "Virginia Lottery latest-result page"
+        "extra": 7,
+        "source": "Virginia Lottery official download"
       },
       "result": null
     },
     {
       "game": "pick4",
       "name": "Pick 4",
-      "id": 186,
-      "created": "2026-11-28T20:07:53.140389+00:00",
-      "stream": "Night",
+      "id": 189,
+      "created": "2026-11-29T10:27:37.310851+00:00",
+      "stream": "Day",
       "method": "digit_box_v4",
       "picks": [
         {
           "numbers": [
-            1,
+            0,
             2,
-            4,
-            8
+            8,
+            9
           ],
           "bonus": null,
           "rank": 1,
@@ -125,9 +125,9 @@
         {
           "numbers": [
             0,
-            4,
-            6,
-            7
+            3,
+            5,
+            6
           ],
           "bonus": null,
           "play_type": "any_order",
@@ -149,14 +149,14 @@
           "active": null,
           "confirmed": false,
           "log_evidence": {
-            "pooled": 0.07662679999814517,
-            "position": -2.619523152240001,
-            "session": -5.028297386210642,
-            "echo": -4.6758795804482105
+            "pooled": 0.15987222016199443,
+            "position": -2.535217017198877,
+            "session": -5.017590795524613,
+            "echo": -4.718647041507276
           },
           "threshold": 7.272398392570047,
           "epoch": 1,
-          "epoch_draws": 525,
+          "epoch_draws": 526,
           "prewarm_draws": 700,
           "anchor": "2024-01-01",
           "formula_revision": "fixed_epoch_evidence_v1",
@@ -167,40 +167,40 @@
         }
       },
       "target": {
-        "at": "2026-11-29T04:00:00+00:00",
-        "stream": "Night"
+        "at": "2026-11-29T18:59:00+00:00",
+        "stream": "Day"
       },
       "training_latest": {
         "game": "pick4",
-        "at": "2026-11-28T18:59:00+00:00",
-        "stream": "Day",
+        "at": "2026-11-29T04:00:00+00:00",
+        "stream": "Night",
         "numbers": [
           4,
           4,
-          6,
-          1
+          8,
+          9
         ],
         "bonus": null,
-        "extra": 3,
-        "source": "Virginia Lottery latest-result page"
+        "extra": 2,
+        "source": "Virginia Lottery official download"
       },
       "result": null
     },
     {
       "game": "pick5",
       "name": "Pick 5",
-      "id": 187,
-      "created": "2026-11-28T20:07:53.140389+00:00",
-      "stream": "Night",
+      "id": 190,
+      "created": "2026-11-29T10:27:37.310851+00:00",
+      "stream": "Day",
       "method": "digit_box_v4",
       "picks": [
         {
           "numbers": [
             0,
-            2,
             3,
-            4,
-            8
+            5,
+            7,
+            9
           ],
           "bonus": null,
           "rank": 1,
@@ -220,10 +220,10 @@
         {
           "numbers": [
             0,
-            2,
-            4,
+            1,
             5,
-            6
+            7,
+            9
           ],
           "bonus": null,
           "play_type": "any_order",
@@ -245,14 +245,14 @@
           "active": null,
           "confirmed": false,
           "log_evidence": {
-            "pooled": -2.5988066485540826,
-            "position": -0.9661121712327749,
-            "session": -7.062844214712456,
-            "echo": -17.606964676671744
+            "pooled": -2.590078114414541,
+            "position": -0.9797341930038617,
+            "session": -7.070192128517878,
+            "echo": -17.27559056511034
           },
           "threshold": 7.272398392570047,
           "epoch": 1,
-          "epoch_draws": 525,
+          "epoch_draws": 526,
           "prewarm_draws": 700,
           "anchor": "2024-01-01",
           "formula_revision": "fixed_epoch_evidence_v1",
@@ -263,46 +263,46 @@
         }
       },
       "target": {
-        "at": "2026-11-29T04:00:00+00:00",
-        "stream": "Night"
+        "at": "2026-11-29T18:59:00+00:00",
+        "stream": "Day"
       },
       "training_latest": {
         "game": "pick5",
-        "at": "2026-11-28T18:59:00+00:00",
-        "stream": "Day",
+        "at": "2026-11-29T04:00:00+00:00",
+        "stream": "Night",
         "numbers": [
+          5,
+          6,
           8,
-          7,
-          0,
-          4,
-          1
+          6,
+          0
         ],
         "bonus": null,
-        "extra": 6,
-        "source": "Virginia Lottery latest-result page"
+        "extra": 1,
+        "source": "Virginia Lottery official download"
       },
       "result": null
     },
     {
       "game": "cash5",
       "name": "Cash 5",
-      "id": 182,
-      "created": "2026-11-28T11:50:50.910317+00:00",
+      "id": 191,
+      "created": "2026-11-29T10:27:37.310851+00:00",
       "stream": "Main",
       "method": "ensemble",
       "picks": [
         {
           "numbers": [
-            16,
-            19,
-            21,
-            22,
-            44
+            24,
+            26,
+            27,
+            35,
+            41
           ],
           "bonus": null,
           "rank": 1,
           "role": "primary",
-          "model_weight_score": 8.09608770253197e-07,
+          "model_weight_score": 4.3383132071166224e-07,
           "ranking_version": "ensemble_sampling_v1"
         }
       ],
@@ -310,28 +310,28 @@
         {
           "numbers": [
             3,
-            5,
-            11,
-            17,
-            35
+            7,
+            9,
+            15,
+            30
           ],
           "bonus": null
         }
       ],
       "target": {
-        "at": "2026-11-29T04:00:00+00:00",
+        "at": "2026-11-30T04:00:00+00:00",
         "stream": "Main"
       },
       "training_latest": {
         "game": "cash5",
-        "at": "2026-11-28T04:00:00+00:00",
+        "at": "2026-11-29T04:00:00+00:00",
         "stream": "Main",
         "numbers": [
-          6,
-          17,
-          19,
-          21,
-          33
+          13,
+          20,
+          34,
+          36,
+          39
         ],
         "bonus": null,
         "extra": null,
@@ -342,54 +342,54 @@
     {
       "game": "powerball",
       "name": "Powerball",
-      "id": 165,
-      "created": "2026-11-26T08:23:30.244477+00:00",
+      "id": 192,
+      "created": "2026-11-29T10:27:37.310851+00:00",
       "stream": "Main",
       "method": "ensemble",
       "picks": [
         {
           "numbers": [
-            17,
+            29,
             37,
-            48,
-            56,
-            62
+            38,
+            53,
+            55
           ],
-          "bonus": 10,
+          "bonus": 5,
           "rank": 1,
           "role": "primary",
-          "model_weight_score": 3.9324407339264786e-09,
+          "model_weight_score": 3.7086133879932814e-09,
           "ranking_version": "ensemble_sampling_v1"
         }
       ],
       "baseline": [
         {
           "numbers": [
-            7,
-            14,
-            16,
-            52,
-            68
+            15,
+            39,
+            41,
+            42,
+            58
           ],
-          "bonus": 1
+          "bonus": 23
         }
       ],
       "target": {
-        "at": "2026-11-29T03:59:00+00:00",
+        "at": "2026-12-01T03:59:00+00:00",
         "stream": "Main"
       },
       "training_latest": {
         "game": "powerball",
-        "at": "2026-11-26T03:59:00+00:00",
+        "at": "2026-11-29T03:59:00+00:00",
         "stream": "Main",
         "numbers": [
-          23,
-          43,
-          57,
-          58,
-          68
+          1,
+          25,
+          38,
+          44,
+          67
         ],
-        "bonus": 12,
+        "bonus": 2,
         "extra": null,
         "source": "Virginia Lottery official download"
       },
@@ -454,54 +454,54 @@
     {
       "game": "millionaireforlife",
       "name": "Millionaire for Life",
-      "id": 184,
-      "created": "2026-11-28T11:50:50.910317+00:00",
+      "id": 193,
+      "created": "2026-11-29T10:27:37.310851+00:00",
       "stream": "Main",
       "method": "ensemble",
       "picks": [
         {
           "numbers": [
-            16,
-            41,
-            42,
-            47,
-            52
+            11,
+            33,
+            37,
+            38,
+            39
           ],
           "bonus": 4,
           "rank": 1,
           "role": "primary",
-          "model_weight_score": 4.8172035457756593e-08,
+          "model_weight_score": 7.061365568958221e-08,
           "ranking_version": "ensemble_sampling_v1"
         }
       ],
       "baseline": [
         {
           "numbers": [
-            17,
-            21,
-            24,
-            39,
-            46
+            5,
+            28,
+            47,
+            50,
+            51
           ],
           "bonus": 3
         }
       ],
       "target": {
-        "at": "2026-11-29T04:15:00+00:00",
+        "at": "2026-11-30T04:15:00+00:00",
         "stream": "Main"
       },
       "training_latest": {
         "game": "millionaireforlife",
-        "at": "2026-11-28T04:15:00+00:00",
+        "at": "2026-11-29T04:15:00+00:00",
         "stream": "Main",
         "numbers": [
-          11,
+          16,
           22,
-          31,
+          32,
           34,
           51
         ],
-        "bonus": 4,
+        "bonus": 5,
         "extra": null,
         "source": "Virginia Lottery official download"
       },
@@ -510,58 +510,58 @@
     {
       "game": "bankamillion",
       "name": "Bank a Million",
-      "id": 167,
-      "created": "2026-11-26T08:23:30.244477+00:00",
+      "id": 194,
+      "created": "2026-11-29T10:27:37.310851+00:00",
       "stream": "Main",
       "method": "ensemble",
       "picks": [
         {
           "numbers": [
-            11,
-            12,
-            28,
-            29,
-            30,
-            40
+            14,
+            15,
+            16,
+            18,
+            21,
+            29
           ],
           "bonus": null,
           "rank": 1,
           "role": "primary",
-          "model_weight_score": 1.9498869707081477e-07,
+          "model_weight_score": 3.2640071299557325e-07,
           "ranking_version": "ensemble_sampling_v1"
         }
       ],
       "baseline": [
         {
           "numbers": [
-            2,
+            4,
+            7,
             16,
-            19,
-            34,
-            38,
-            39
+            18,
+            24,
+            27
           ],
           "bonus": null
         }
       ],
       "target": {
-        "at": "2026-11-29T04:00:00+00:00",
+        "at": "2026-12-03T04:00:00+00:00",
         "stream": "Main"
       },
       "training_latest": {
         "game": "bankamillion",
-        "at": "2026-11-26T04:00:00+00:00",
+        "at": "2026-11-29T04:00:00+00:00",
         "stream": "Main",
         "numbers": [
-          6,
-          18,
-          26,
-          27,
-          30,
-          34
+          12,
+          21,
+          22,
+          29,
+          34,
+          38
         ],
         "bonus": null,
-        "extra": 37,
+        "extra": 31,
         "source": "Virginia Lottery official download"
       },
       "result": null
@@ -570,7 +570,7 @@
   "failures": [
     {
       "game": "cashpop",
-      "error": "Waiting for latest completed Rush Hour result (2026-11-28T17:00:00-05:00); new picks withheld"
+      "error": "Waiting for latest completed After Hours result (2026-11-28T23:59:00-05:00); new picks withheld"
     }
   ]
 }
