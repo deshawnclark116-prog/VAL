@@ -1,6 +1,6 @@
 # VAL frozen future-draw one-number test
 
-Latest run (UTC): 2026-12-01T04:05:59.419074+00:00
+Latest run (UTC): 2026-12-01T12:03:12.378110+00:00
 
 **Paper predictions only. No money wagered.**
 Each named method gets one number for the same exact future
@@ -15,15 +15,15 @@ A few hits cannot prove a persistent lottery advantage.
 
 ## Pick3
 
-Draws recorded: 27. Graded: 25. Pending: 2.
+Draws recorded: 27. Graded: 26. Pending: 1.
 
 | Method | Paper picks graded | Straight | Any Order | Fair expected Any Order | Average log-score vs fair |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| random | 25 | 0 | 0 | 0.135 | +0.00000 |
-| position_hot_top_500 | 25 | 0 | 0 | 0.090 | -0.03819 |
-| position_cold_top_30 | 25 | 0 | 0 | 0.120 | -0.00282 |
-| session_hier_sample_500 | 25 | 0 | 0 | 0.129 | -0.11131 |
-| position_cold_sample_1000 | 25 | 0 | 0 | 0.138 | +0.01715 |
+| random | 26 | 0 | 0 | 0.141 | +0.00000 |
+| position_hot_top_500 | 26 | 0 | 0 | 0.093 | -0.03308 |
+| position_cold_top_30 | 26 | 0 | 0 | 0.126 | -0.00532 |
+| session_hier_sample_500 | 26 | 0 | 0 | 0.135 | -0.10163 |
+| position_cold_sample_1000 | 26 | 0 | 0 | 0.144 | +0.01576 |
 
 ### Frozen forecast checked against later draws (diagnostic)
 
@@ -33,12 +33,12 @@ Position matches alone do not constitute prize wins.
 
 | Offset | Matured forecasts | random | position_hot_top_500 | position_cold_top_30 | session_hier_sample_500 | position_cold_sample_1000 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0 | 25 | 10.67% | 5.33% | 8.00% | 12.00% | 13.33% |
-| 1 | 24 | 11.11% | 5.56% | 5.56% | 12.50% | 4.17% |
-| 2 | 24 | 11.11% | 6.94% | 11.11% | 12.50% | 8.33% |
-| 3 | 23 | 15.94% | 7.25% | 13.04% | 17.39% | 8.70% |
-| 5 | 21 | 17.46% | 6.35% | 11.11% | 11.11% | 9.52% |
-| 7 | 19 | 10.53% | 8.77% | 17.54% | 8.77% | 5.26% |
+| 0 | 26 | 10.26% | 5.13% | 7.69% | 11.54% | 12.82% |
+| 1 | 26 | 12.82% | 5.13% | 5.13% | 11.54% | 5.13% |
+| 2 | 25 | 13.33% | 6.67% | 10.67% | 12.00% | 8.00% |
+| 3 | 24 | 15.28% | 6.94% | 12.50% | 16.67% | 9.72% |
+| 5 | 23 | 15.94% | 5.80% | 10.14% | 11.59% | 10.14% |
+| 7 | 21 | 9.52% | 7.94% | 15.87% | 7.94% | 6.35% |
 
 
 Most recent future target: 2026-12-01 Day; created 2026-12-01T04:05:59.419074+00:00.
@@ -47,15 +47,15 @@ Precommitted paper numbers: random: 854, position_hot_top_500: 262, position_col
 
 ## Pick4
 
-Draws recorded: 27. Graded: 25. Pending: 2.
+Draws recorded: 27. Graded: 26. Pending: 1.
 
 | Method | Paper picks graded | Straight | Any Order | Fair expected Any Order | Average log-score vs fair |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| random | 25 | 0 | 1 | 0.044 | +0.00000 |
-| position_hot_top_500 | 25 | 0 | 0 | 0.050 | +0.01807 |
-| position_cold_top_30 | 25 | 0 | 0 | 0.033 | -0.03579 |
-| session_hier_sample_500 | 25 | 0 | 0 | 0.034 | +0.03867 |
-| position_cold_sample_1000 | 25 | 0 | 0 | 0.048 | -0.01809 |
+| random | 26 | 0 | 1 | 0.045 | +0.00000 |
+| position_hot_top_500 | 26 | 0 | 0 | 0.053 | +0.01862 |
+| position_cold_top_30 | 26 | 0 | 0 | 0.036 | -0.03594 |
+| session_hier_sample_500 | 26 | 0 | 0 | 0.037 | +0.03340 |
+| position_cold_sample_1000 | 26 | 0 | 0 | 0.050 | -0.01850 |
 
 ### Frozen forecast checked against later draws (diagnostic)
 
@@ -65,12 +65,12 @@ Position matches alone do not constitute prize wins.
 
 | Offset | Matured forecasts | random | position_hot_top_500 | position_cold_top_30 | session_hier_sample_500 | position_cold_sample_1000 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0 | 25 | 14.00% | 9.00% | 10.00% | 10.00% | 8.00% |
-| 1 | 24 | 13.54% | 11.46% | 10.42% | 8.33% | 8.33% |
-| 2 | 24 | 12.50% | 11.46% | 7.29% | 9.38% | 11.46% |
-| 3 | 23 | 9.78% | 9.78% | 9.78% | 6.52% | 4.35% |
-| 5 | 21 | 9.52% | 8.33% | 2.38% | 11.90% | 11.90% |
-| 7 | 19 | 9.21% | 6.58% | 6.58% | 11.84% | 11.84% |
+| 0 | 26 | 13.46% | 8.65% | 10.58% | 10.58% | 7.69% |
+| 1 | 26 | 12.50% | 11.54% | 10.58% | 8.65% | 9.62% |
+| 2 | 25 | 12.00% | 11.00% | 7.00% | 10.00% | 11.00% |
+| 3 | 24 | 9.38% | 11.46% | 9.38% | 6.25% | 4.17% |
+| 5 | 23 | 9.78% | 8.70% | 3.26% | 11.96% | 10.87% |
+| 7 | 21 | 10.71% | 7.14% | 7.14% | 10.71% | 11.90% |
 
 
 Most recent future target: 2026-12-01 Day; created 2026-12-01T04:05:59.419074+00:00.
@@ -79,15 +79,15 @@ Precommitted paper numbers: random: 8549, position_hot_top_500: 7928, position_c
 
 ## Pick5
 
-Draws recorded: 27. Graded: 25. Pending: 2.
+Draws recorded: 27. Graded: 26. Pending: 1.
 
 | Method | Paper picks graded | Straight | Any Order | Fair expected Any Order | Average log-score vs fair |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| random | 25 | 0 | 0 | 0.020 | +0.00000 |
-| position_hot_top_500 | 25 | 0 | 0 | 0.015 | +0.06280 |
-| position_cold_top_30 | 25 | 0 | 0 | 0.016 | +0.01311 |
-| session_hier_sample_500 | 25 | 0 | 0 | 0.019 | +0.10254 |
-| position_cold_sample_1000 | 25 | 0 | 0 | 0.018 | -0.02446 |
+| random | 26 | 0 | 0 | 0.021 | +0.00000 |
+| position_hot_top_500 | 26 | 0 | 0 | 0.015 | +0.06715 |
+| position_cold_top_30 | 26 | 0 | 0 | 0.016 | +0.00686 |
+| session_hier_sample_500 | 26 | 0 | 0 | 0.019 | +0.09355 |
+| position_cold_sample_1000 | 26 | 0 | 0 | 0.019 | -0.02232 |
 
 ### Frozen forecast checked against later draws (diagnostic)
 
@@ -97,12 +97,12 @@ Position matches alone do not constitute prize wins.
 
 | Offset | Matured forecasts | random | position_hot_top_500 | position_cold_top_30 | session_hier_sample_500 | position_cold_sample_1000 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0 | 25 | 8.80% | 16.00% | 12.00% | 10.40% | 12.00% |
-| 1 | 24 | 8.33% | 15.00% | 9.17% | 16.67% | 15.83% |
-| 2 | 24 | 10.83% | 15.00% | 10.00% | 6.67% | 8.33% |
-| 3 | 23 | 12.17% | 13.91% | 13.91% | 15.65% | 10.43% |
-| 5 | 21 | 10.48% | 13.33% | 13.33% | 10.48% | 7.62% |
-| 7 | 19 | 10.53% | 14.74% | 13.68% | 10.53% | 8.42% |
+| 0 | 26 | 9.23% | 15.38% | 11.54% | 10.00% | 11.54% |
+| 1 | 26 | 8.46% | 16.15% | 8.46% | 15.38% | 15.38% |
+| 2 | 25 | 10.40% | 16.80% | 9.60% | 6.40% | 8.00% |
+| 3 | 24 | 11.67% | 13.33% | 13.33% | 15.00% | 10.00% |
+| 5 | 23 | 10.43% | 14.78% | 12.17% | 9.57% | 7.83% |
+| 7 | 21 | 9.52% | 16.19% | 12.38% | 9.52% | 7.62% |
 
 
 Most recent future target: 2026-12-01 Day; created 2026-12-01T04:05:59.419074+00:00.
