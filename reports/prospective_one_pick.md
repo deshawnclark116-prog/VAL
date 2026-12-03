@@ -1,6 +1,6 @@
 # VAL frozen future-draw one-number test
 
-Latest run (UTC): 2026-12-03T16:00:41.445189+00:00
+Latest run (UTC): 2026-12-03T22:15:29.088741+00:00
 
 **Paper predictions only. No money wagered.**
 Each named method gets one number for the same exact future
@@ -15,7 +15,7 @@ A few hits cannot prove a persistent lottery advantage.
 
 ## Pick3
 
-Draws recorded: 29. Graded: 28. Pending: 1.
+Draws recorded: 30. Graded: 28. Pending: 2.
 
 | Method | Paper picks graded | Straight | Any Order | Fair expected Any Order | Average log-score vs fair |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -41,13 +41,13 @@ Position matches alone do not constitute prize wins.
 | 7 | 24 | 9.72% | 9.72% | 15.28% | 6.94% | 6.94% |
 
 
-Most recent future target: 2026-12-03 Day; created 2026-12-03T16:00:41.445189+00:00.
+Most recent future target: 2026-12-03 Night; created 2026-12-03T22:15:29.088741+00:00.
 
-Precommitted paper numbers: random: 217, position_hot_top_500: 242, position_cold_top_30: 035, session_hier_sample_500: 869, position_cold_sample_1000: 634.
+Precommitted paper numbers: random: 029, position_hot_top_500: 242, position_cold_top_30: 030, session_hier_sample_500: 838, position_cold_sample_1000: 185.
 
 ## Pick4
 
-Draws recorded: 29. Graded: 28. Pending: 1.
+Draws recorded: 30. Graded: 28. Pending: 2.
 
 | Method | Paper picks graded | Straight | Any Order | Fair expected Any Order | Average log-score vs fair |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -73,13 +73,13 @@ Position matches alone do not constitute prize wins.
 | 7 | 24 | 10.42% | 6.25% | 8.33% | 10.42% | 12.50% |
 
 
-Most recent future target: 2026-12-03 Day; created 2026-12-03T16:00:41.445189+00:00.
+Most recent future target: 2026-12-03 Night; created 2026-12-03T22:15:29.088741+00:00.
 
-Precommitted paper numbers: random: 0581, position_hot_top_500: 3928, position_cold_top_30: 6075, session_hier_sample_500: 5101, position_cold_sample_1000: 2860.
+Precommitted paper numbers: random: 8062, position_hot_top_500: 3928, position_cold_top_30: 2022, session_hier_sample_500: 3543, position_cold_sample_1000: 3511.
 
 ## Pick5
 
-Draws recorded: 29. Graded: 28. Pending: 1.
+Draws recorded: 30. Graded: 28. Pending: 2.
 
 | Method | Paper picks graded | Straight | Any Order | Fair expected Any Order | Average log-score vs fair |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -105,9 +105,9 @@ Position matches alone do not constitute prize wins.
 | 7 | 24 | 8.33% | 14.17% | 12.50% | 9.17% | 7.50% |
 
 
-Most recent future target: 2026-12-03 Day; created 2026-12-03T16:00:41.445189+00:00.
+Most recent future target: 2026-12-03 Night; created 2026-12-03T22:15:29.088741+00:00.
 
-Precommitted paper numbers: random: 63708, position_hot_top_500: 40031, position_cold_top_30: 01192, session_hier_sample_500: 28451, position_cold_sample_1000: 73017.
+Precommitted paper numbers: random: 34516, position_hot_top_500: 40431, position_cold_top_30: 69193, session_hier_sample_500: 59139, position_cold_sample_1000: 08001.
 
 ## Reliability
 
