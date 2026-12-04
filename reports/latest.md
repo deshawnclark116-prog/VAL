@@ -1,6 +1,6 @@
 # VAL next-draw report
 
-Updated: 2026-12-04T04:42:48.583520-05:00 · Eastern time
+Updated: 2026-12-04T14:07:00.714527-05:00 · Eastern time
 
 Paper picks for research. These weights are not proven winning probabilities.
 
@@ -14,9 +14,6 @@ Picks use previous completed results from ALL sessions of the same game: today's
 
 | Game | Target draw (ET) | Session | Batch | One prediction | Latest result used (ET) | Latest winning numbers used |
 | --- | --- | --- | --- | --- | --- | --- |
-| Pick 3 | 2026-12-04T13:59:00-05:00 | Day | #225 | **Paper:** `1 3 5` | 2026-12-03T23:00:00-05:00 | `5 5 7` (Night) |
-| Pick 4 | 2026-12-04T13:59:00-05:00 | Day | #226 | **Paper:** `2 4 5 6` | 2026-12-03T23:00:00-05:00 | `5 7 6 6` (Night) |
-| Pick 5 | 2026-12-04T13:59:00-05:00 | Day | #227 | **Paper:** `1 3 7 8 9` | 2026-12-03T23:00:00-05:00 | `7 7 2 7 8` (Night) |
 | Cash 5 | 2026-12-04T23:00:00-05:00 | Main | #228 | **Primary:** `2 4 6 7 33` | 2026-12-03T23:00:00-05:00 | `18 19 34 39 43` (Main) |
 | Powerball | 2026-12-05T22:59:00-05:00 | Main | #222 | **Primary:** `1 3 12 23 43 + 19` | 2026-12-02T22:59:00-05:00 | `1 28 34 39 44 + 16` (Main) |
 | Mega Millions | 2026-12-04T23:00:00-05:00 | Main | #216 | **Primary:** `13 38 46 53 61 + 12` | 2026-12-01T23:00:00-05:00 | `11 26 29 31 52 + 10` (Main) |
@@ -70,9 +67,6 @@ Pending batches: 9. This report retains the original saved picks and controls; n
 
 | Game (all sessions) | Ensemble full Box wins | Random full Box wins | Ensemble exact wins | Random exact wins | Frequency p-value |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Pick 3 | 0 | 0 | 0 | 0 | 0.3277 |
-| Pick 4 | 0 | 0 | 0 | 0 | 0.8751 |
-| Pick 5 | 0 | 0 | 0 | 0 | 0.9690 |
 | Cash 5 | — | — | 0 | 0 | 0.7612 |
 | Powerball | — | — | 0 | 0 | 0.8062 |
 | Mega Millions | — | — | 0 | 0 | 0.3357 |
@@ -89,4 +83,7 @@ Nine recurring games update from Virginia Lottery official downloads. Same-day P
 
 ### Update / analysis failures
 
-- Cash Pop: Waiting for latest completed After Hours result (2026-12-03T23:59:00-05:00); new picks withheld
+- Pick 3: Waiting for latest completed Day result (2026-12-04T13:59:00-05:00); new picks withheld
+- Pick 4: Waiting for latest completed Day result (2026-12-04T13:59:00-05:00); new picks withheld
+- Pick 5: Waiting for latest completed Day result (2026-12-04T13:59:00-05:00); new picks withheld
+- Cash Pop: Waiting for latest completed Lunch Break result (2026-12-04T12:00:00-05:00); new picks withheld
