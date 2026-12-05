@@ -7,18 +7,9 @@ A full Any Order hit requires all digits including repetitions.
 
 | Game | Settled draws | Model Box wins | Random Box wins | Model paper net | Random paper net | Prospectively active | Mean log gain |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| pick3 | 10 | 0 | 0 | $-30 | $-30 | 0 | +0.000000 |
-| pick4 | 10 | 0 | 0 | $-30 | $-30 | 0 | +0.000000 |
-| pick5 | 10 | 0 | 0 | $-30 | $-30 | 0 | +0.000000 |
-
-Latest frozen pick3: 2026-12-04 Night; saved 2026-12-05T02:57:53.773489+00:00.
-Model active: No — fair baseline; Box tickets: [[0, 3, 4], [2, 4, 5], [4, 6, 8]]; controls: [[0, 2, 9], [2, 7, 8], [3, 6, 7]].
-
-Latest frozen pick4: 2026-12-04 Night; saved 2026-12-05T02:57:53.773489+00:00.
-Model active: No — fair baseline; Box tickets: [[0, 1, 3, 9], [0, 2, 6, 9], [1, 4, 5, 9]]; controls: [[0, 2, 7, 8], [2, 3, 4, 6], [2, 4, 6, 7]].
-
-Latest frozen pick5: 2026-12-04 Night; saved 2026-12-05T02:57:53.773489+00:00.
-Model active: No — fair baseline; Box tickets: [[0, 1, 2, 5, 6], [2, 3, 4, 7, 8], [2, 3, 6, 7, 9]]; controls: [[0, 2, 3, 6, 9], [0, 2, 4, 6, 9], [0, 2, 5, 7, 9]].
+| pick3 | 11 | 0 | 0 | $-33 | $-33 | 0 | +0.000000 |
+| pick4 | 11 | 0 | 0 | $-33 | $-33 | 0 | +0.000000 |
+| pick5 | 11 | 0 | 0 | $-33 | $-33 | 0 | +0.000000 |
 
 ## Promotion rule
 
