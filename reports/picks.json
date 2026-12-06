@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:17:10.940754+00:00",
+  "generated_at": "2026-12-06T01:02:01.199182+00:00",
   "batches": [
     {
       "game": "pick3",
@@ -182,6 +182,103 @@
         ],
         "bonus": null,
         "extra": 0,
+        "source": "Virginia Lottery latest-result page"
+      },
+      "result": null
+    },
+    {
+      "game": "pick5",
+      "name": "Pick 5",
+      "id": 241,
+      "created": "2026-12-06T01:02:01.199182+00:00",
+      "stream": "Night",
+      "method": "digit_box_v4",
+      "picks": [
+        {
+          "numbers": [
+            0,
+            3,
+            4,
+            7,
+            8
+          ],
+          "bonus": null,
+          "rank": 1,
+          "role": "primary",
+          "ranking_version": "digit_box_v4_fixed_epoch_evidence_v1",
+          "formula_revision": "fixed_epoch_evidence_v1",
+          "model_weight_score": 0.0012000000000000025,
+          "box_probability": 0.0012000000000000025,
+          "box_ways": 120,
+          "box_payout_usd_1_dollar": 400,
+          "play_type": "any_order",
+          "signal_gate_passed": false,
+          "formula_version": "digit_box_v4"
+        }
+      ],
+      "baseline": [
+        {
+          "numbers": [
+            0,
+            2,
+            3,
+            5,
+            8
+          ],
+          "bonus": null,
+          "play_type": "any_order",
+          "box_ways": 120
+        }
+      ],
+      "model_meta": {
+        "formula_version": "digit_box_v4",
+        "formula_revision": "fixed_epoch_evidence_v1",
+        "play_type": "any_order",
+        "ticket_stake_usd": 1,
+        "complete_multiset_match_required": true,
+        "signal_gate_passed": false,
+        "signal_strength": 0.0,
+        "passed_experts": [],
+        "calibration_observations": 140,
+        "calibration_cluster_days": 140,
+        "online_evidence": {
+          "active": null,
+          "confirmed": false,
+          "log_evidence": {
+            "pooled": -2.854223019819393,
+            "position": -1.1492024981513256,
+            "session": -6.945716470222461,
+            "echo": -17.10789024902464
+          },
+          "threshold": 7.272398392570047,
+          "epoch": 1,
+          "epoch_draws": 539,
+          "prewarm_draws": 700,
+          "anchor": "2024-01-01",
+          "formula_revision": "fixed_epoch_evidence_v1",
+          "recent_n": 0,
+          "recent_mean": 0.0,
+          "recent_first_half": 0.0,
+          "recent_second_half": 0.0
+        }
+      },
+      "target": {
+        "at": "2026-12-06T04:00:00+00:00",
+        "stream": "Night"
+      },
+      "training_latest": {
+        "game": "pick5",
+        "at": "2026-12-05T18:59:00+00:00",
+        "stream": "Day",
+        "numbers": [
+          2,
+          6,
+          9,
+          7,
+          5
+        ],
+        "bonus": null,
+        "extra": 4,
         "source": "Virginia Lottery latest-result page"
       },
       "result": null
@@ -472,12 +569,8 @@
   ],
   "failures": [
     {
-      "game": "pick5",
-      "error": "Waiting for latest completed Day result (2026-12-05T13:59:00-05:00); new picks withheld"
-    },
-    {
       "game": "cashpop",
-      "error": "Waiting for latest completed Lunch Break result (2026-12-05T12:00:00-05:00); new picks withheld"
+      "error": "Waiting for latest completed Rush Hour result (2026-12-05T17:00:00-05:00); new picks withheld"
     }
   ]
 }
