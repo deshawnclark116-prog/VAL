@@ -15712,6 +15712,48 @@
                 "log_score_gain_vs_fair": -0.1366410433
               }
             }
+          },
+          "7": {
+            "offset_draws": 7,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              0,
+              8
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0006065979
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0040337933
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.009033308
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0125941853
+              }
+            }
           }
         }
       },
@@ -16169,6 +16211,48 @@
                 "any_order_including_straight": false,
                 "fireball_any_order": false,
                 "log_score_gain_vs_fair": -0.0272059786
+              }
+            }
+          },
+          "5": {
+            "offset_draws": 5,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Day",
+            "actual_numbers": [
+              7,
+              8,
+              2
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0594529324
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0154311299
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.3429193027
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0330979861
               }
             }
           }
@@ -16630,6 +16714,48 @@
                 "log_score_gain_vs_fair": -0.1366435289
               }
             }
+          },
+          "5": {
+            "offset_draws": 5,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              0,
+              8
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0298041968
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0187034172
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0471820264
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": true,
+                "log_score_gain_vs_fair": 0.0125916996
+              }
+            }
           }
         }
       },
@@ -17047,6 +17173,48 @@
                 "log_score_gain_vs_fair": -0.1366435289
               }
             }
+          },
+          "3": {
+            "offset_draws": 3,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Day",
+            "actual_numbers": [
+              7,
+              8,
+              2
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.071574293
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0381683404
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.3445193031
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0331004717
+              }
+            }
           }
         }
       },
@@ -17422,6 +17590,90 @@
                 "log_score_gain_vs_fair": -0.1286022042
               }
             }
+          },
+          "2": {
+            "offset_draws": 2,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Day",
+            "actual_numbers": [
+              7,
+              8,
+              2
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.071574293
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0819435016
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.100035801
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.028669271
+              }
+            }
+          },
+          "3": {
+            "offset_draws": 3,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              0,
+              8
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0300204831
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0015835408
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0134483262
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0084007155
+              }
+            }
           }
         }
       },
@@ -17755,6 +18007,90 @@
                 "log_score_gain_vs_fair": -0.1286022042
               }
             }
+          },
+          "1": {
+            "offset_draws": 1,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Day",
+            "actual_numbers": [
+              7,
+              8,
+              2
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.071574293
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0819435016
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.3445193031
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.028669271
+              }
+            }
+          },
+          "2": {
+            "offset_draws": 2,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              0,
+              8
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0300204831
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0015835408
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0755733382
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0084007155
+              }
+            }
           }
         }
       },
@@ -18003,7 +18339,135 @@
             "fair_box_probability": 0.006
           }
         },
-        "result": null
+        "result": {
+          "date": "2026-12-06",
+          "stream": "Day",
+          "official_numbers": [
+            7,
+            8,
+            2
+          ],
+          "official_fireball": 0,
+          "graded_at_utc": "2026-12-07T04:28:43.468261+00:00",
+          "methods": {
+            "random": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.0
+            },
+            "position_hot_top_500": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": -0.071574293
+            },
+            "position_cold_top_30": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.0819435016
+            },
+            "session_hier_sample_500": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.100035801
+            },
+            "position_cold_sample_1000": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": -0.028669271
+            }
+          }
+        },
+        "horizon_results": {
+          "0": {
+            "offset_draws": 0,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Day",
+            "actual_numbers": [
+              7,
+              8,
+              2
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.071574293
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0819435016
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.100035801
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.028669271
+              }
+            }
+          },
+          "1": {
+            "offset_draws": 1,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              0,
+              8
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0300204831
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0015835408
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0134483262
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0084007155
+              }
+            }
+          }
+        }
       },
       {
         "id": "c414b14a59239c42",
@@ -18248,6 +18712,339 @@
               ]
             ],
             "fair_box_probability": 0.003
+          }
+        },
+        "result": {
+          "date": "2026-12-06",
+          "stream": "Night",
+          "official_numbers": [
+            6,
+            0,
+            8
+          ],
+          "official_fireball": 5,
+          "graded_at_utc": "2026-12-07T04:28:43.468261+00:00",
+          "methods": {
+            "random": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.0
+            },
+            "position_hot_top_500": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": -0.0300204831
+            },
+            "position_cold_top_30": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": -0.0010009285
+            },
+            "session_hier_sample_500": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": -0.1108770549
+            },
+            "position_cold_sample_1000": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.0083636137
+            }
+          }
+        },
+        "horizon_results": {
+          "0": {
+            "offset_draws": 0,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              0,
+              8
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0300204831
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0010009285
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.1108770549
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0083636137
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "f686c43b4d902063",
+        "version": "val_prospective_one_pick_v1",
+        "created_at_utc": "2026-12-07T04:28:43.468261+00:00",
+        "target": {
+          "game": "pick3",
+          "date": "2026-12-07",
+          "stream": "Day",
+          "draw_at_utc": "2026-12-07T18:59:00+00:00",
+          "wagers_close_utc": "2026-12-07T18:53:00+00:00"
+        },
+        "training_draws_available": 23795,
+        "training_latest_date": "2026-12-06",
+        "predictions": {
+          "random": {
+            "numbers": [
+              0,
+              6,
+              5
+            ],
+            "forecast_by_position": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ],
+            "fair_box_probability": 0.006
+          },
+          "position_hot_top_500": {
+            "numbers": [
+              2,
+              4,
+              2
+            ],
+            "forecast_by_position": [
+              [
+                0.08142857142857143,
+                0.09857142857142857,
+                0.11571428571428571,
+                0.09428571428571429,
+                0.10571428571428572,
+                0.10142857142857142,
+                0.1,
+                0.09571428571428571,
+                0.10142857142857142,
+                0.10571428571428572
+              ],
+              [
+                0.09714285714285714,
+                0.08714285714285715,
+                0.10428571428571429,
+                0.08714285714285715,
+                0.11428571428571428,
+                0.1,
+                0.11142857142857143,
+                0.10714285714285714,
+                0.08571428571428572,
+                0.10571428571428572
+              ],
+              [
+                0.09285714285714286,
+                0.11571428571428571,
+                0.11857142857142858,
+                0.10428571428571429,
+                0.07714285714285714,
+                0.08,
+                0.09571428571428571,
+                0.11,
+                0.10428571428571429,
+                0.10142857142857142
+              ]
+            ],
+            "fair_box_probability": 0.003
+          },
+          "position_cold_top_30": {
+            "numbers": [
+              0,
+              3,
+              6
+            ],
+            "forecast_by_position": [
+              [
+                0.10440311080130017,
+                0.10200271842294643,
+                0.10440311080130017,
+                0.09976062664214291,
+                0.10200271842294643,
+                0.09382885410821125,
+                0.09207488909392054,
+                0.09976062664214291,
+                0.09976062664214291,
+                0.10200271842294643
+              ],
+              [
+                0.09974753079739969,
+                0.09381653694314128,
+                0.09764734757109779,
+                0.10696730989047508,
+                0.09764734757109779,
+                0.09381653694314128,
+                0.10198932825280803,
+                0.10198932825280803,
+                0.10198932825280803,
+                0.104389405525223
+              ],
+              [
+                0.09983688820061837,
+                0.09773482355511856,
+                0.09983688820061837,
+                0.09773482355511856,
+                0.09576017912439465,
+                0.10448292128573061,
+                0.10706313502985136,
+                0.09773482355511856,
+                0.10208069393831255,
+                0.09773482355511856
+              ]
+            ],
+            "fair_box_probability": 0.006
+          },
+          "session_hier_sample_500": {
+            "numbers": [
+              9,
+              8,
+              7
+            ],
+            "forecast_by_position": [
+              [
+                0.06295566502463054,
+                0.09980295566502463,
+                0.11596059113300491,
+                0.09231527093596059,
+                0.09044334975369459,
+                0.0864039408866995,
+                0.10344827586206896,
+                0.10285714285714286,
+                0.1174384236453202,
+                0.1283743842364532
+              ],
+              [
+                0.09270935960591133,
+                0.08443349753694582,
+                0.1005911330049261,
+                0.07753694581280789,
+                0.11576354679802955,
+                0.10344827586206896,
+                0.1257142857142857,
+                0.09064039408866995,
+                0.09113300492610839,
+                0.11802955665024631
+              ],
+              [
+                0.09556650246305419,
+                0.1263054187192118,
+                0.1232512315270936,
+                0.1005911330049261,
+                0.06581280788177339,
+                0.0696551724137931,
+                0.0994088669950739,
+                0.11517241379310345,
+                0.10748768472906403,
+                0.09674876847290641
+              ]
+            ],
+            "fair_box_probability": 0.006
+          },
+          "position_cold_sample_1000": {
+            "numbers": [
+              1,
+              0,
+              2
+            ],
+            "forecast_by_position": [
+              [
+                0.10469757559750091,
+                0.10020200079450399,
+                0.0930487045063736,
+                0.10237583299249362,
+                0.09513994774140784,
+                0.10567152750600445,
+                0.10148944546038678,
+                0.10062568979123049,
+                0.09737884106666722,
+                0.0993704345434312
+              ],
+              [
+                0.09860135663285022,
+                0.10379440810894353,
+                0.09941290411982906,
+                0.10426513346316763,
+                0.09308847226106756,
+                0.10241958703543955,
+                0.09665636563079638,
+                0.09780936503914693,
+                0.10241958703543955,
+                0.10153282067331969
+              ],
+              [
+                0.09788269607170444,
+                0.09346463437771459,
+                0.09312289782442638,
+                0.10253627683505082,
+                0.10954666694296339,
+                0.11124516616806242,
+                0.09749037907785331,
+                0.09487019647251929,
+                0.09950070148801891,
+                0.10034038474168655
+              ]
+            ],
+            "fair_box_probability": 0.006
           }
         },
         "result": null
@@ -36043,6 +36840,49 @@
                 "log_score_gain_vs_fair": -0.0455019909
               }
             }
+          },
+          "7": {
+            "offset_draws": 7,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              8,
+              3,
+              3
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1886132593
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0144496502
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.3133535053
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0850120315
+              }
+            }
           }
         }
       },
@@ -36570,6 +37410,49 @@
                 "any_order_including_straight": false,
                 "fireball_any_order": false,
                 "log_score_gain_vs_fair": 0.0212772267
+              }
+            }
+          },
+          "5": {
+            "offset_draws": 5,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Day",
+            "actual_numbers": [
+              0,
+              9,
+              6,
+              2
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1548763045
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0630508142
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.2811140669
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0822601155
               }
             }
           }
@@ -37101,6 +37984,49 @@
                 "log_score_gain_vs_fair": -0.0461997153
               }
             }
+          },
+          "5": {
+            "offset_draws": 5,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              8,
+              3,
+              3
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1905249403
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0337656981
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.3474253814
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.089333165
+              }
+            }
           }
         }
       },
@@ -37587,6 +38513,49 @@
                 "log_score_gain_vs_fair": -0.0461997153
               }
             }
+          },
+          "3": {
+            "offset_draws": 3,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Day",
+            "actual_numbers": [
+              0,
+              9,
+              6,
+              2
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1809044766
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0397299836
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.3184125418
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.081872665
+              }
+            }
           }
         }
       },
@@ -38030,6 +38999,92 @@
                 "log_score_gain_vs_fair": -0.0426056746
               }
             }
+          },
+          "2": {
+            "offset_draws": 2,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Day",
+            "actual_numbers": [
+              0,
+              9,
+              6,
+              2
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1943274969
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0198076995
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1201177216
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0861455149
+              }
+            }
+          },
+          "3": {
+            "offset_draws": 3,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              8,
+              3,
+              3
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1905249403
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0112278894
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.3420187464
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0894566136
+              }
+            }
           }
         }
       },
@@ -38430,6 +39485,92 @@
                 "log_score_gain_vs_fair": -0.0426056746
               }
             }
+          },
+          "1": {
+            "offset_draws": 1,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Day",
+            "actual_numbers": [
+              0,
+              9,
+              6,
+              2
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1943274969
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0198076995
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.3527865717
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0861455149
+              }
+            }
+          },
+          "2": {
+            "offset_draws": 2,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              8,
+              3,
+              3
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1905249403
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0112278894
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.126479501
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0894566136
+              }
+            }
           }
         }
       },
@@ -38743,7 +39884,138 @@
             "fair_box_probability": 0.0024
           }
         },
-        "result": null
+        "result": {
+          "date": "2026-12-06",
+          "stream": "Day",
+          "official_numbers": [
+            0,
+            9,
+            6,
+            2
+          ],
+          "official_fireball": 4,
+          "graded_at_utc": "2026-12-07T04:28:43.468261+00:00",
+          "methods": {
+            "random": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.0
+            },
+            "position_hot_top_500": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.1943274969
+            },
+            "position_cold_top_30": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.0198076995
+            },
+            "session_hier_sample_500": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.1201177216
+            },
+            "position_cold_sample_1000": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": -0.0861455149
+            }
+          }
+        },
+        "horizon_results": {
+          "0": {
+            "offset_draws": 0,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Day",
+            "actual_numbers": [
+              0,
+              9,
+              6,
+              2
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1943274969
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0198076995
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1201177216
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0861455149
+              }
+            }
+          },
+          "1": {
+            "offset_draws": 1,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              8,
+              3,
+              3
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1905249403
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0112278894
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.3420187464
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0894566136
+              }
+            }
+          }
+        }
       },
       {
         "id": "7bb2fe63fc70954a",
@@ -39053,6 +40325,406 @@
               ]
             ],
             "fair_box_probability": 0.0012
+          }
+        },
+        "result": {
+          "date": "2026-12-06",
+          "stream": "Night",
+          "official_numbers": [
+            6,
+            8,
+            3,
+            3
+          ],
+          "official_fireball": 3,
+          "graded_at_utc": "2026-12-07T04:28:43.468261+00:00",
+          "methods": {
+            "random": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.0
+            },
+            "position_hot_top_500": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.1905249403
+            },
+            "position_cold_top_30": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.0316228449
+            },
+            "session_hier_sample_500": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.126479501
+            },
+            "position_cold_sample_1000": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": -0.0858467143
+            }
+          }
+        },
+        "horizon_results": {
+          "0": {
+            "offset_draws": 0,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              8,
+              3,
+              3
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1905249403
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0316228449
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.126479501
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0858467143
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "59d03e3062ac1c0b",
+        "version": "val_prospective_one_pick_v1",
+        "created_at_utc": "2026-12-07T04:28:43.468261+00:00",
+        "target": {
+          "game": "pick4",
+          "date": "2026-12-07",
+          "stream": "Day",
+          "draw_at_utc": "2026-12-07T18:59:00+00:00",
+          "wagers_close_utc": "2026-12-07T18:53:00+00:00"
+        },
+        "training_draws_available": 23061,
+        "training_latest_date": "2026-12-06",
+        "predictions": {
+          "random": {
+            "numbers": [
+              6,
+              4,
+              8,
+              4
+            ],
+            "forecast_by_position": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ],
+            "fair_box_probability": 0.0012
+          },
+          "position_hot_top_500": {
+            "numbers": [
+              3,
+              9,
+              2,
+              9
+            ],
+            "forecast_by_position": [
+              [
+                0.10857142857142857,
+                0.10714285714285714,
+                0.08142857142857143,
+                0.11142857142857143,
+                0.11,
+                0.09857142857142857,
+                0.09857142857142857,
+                0.10857142857142857,
+                0.07857142857142857,
+                0.09714285714285714
+              ],
+              [
+                0.08857142857142856,
+                0.09142857142857143,
+                0.09428571428571429,
+                0.1,
+                0.10428571428571429,
+                0.10285714285714286,
+                0.10142857142857142,
+                0.08857142857142856,
+                0.11142857142857143,
+                0.11714285714285715
+              ],
+              [
+                0.10857142857142857,
+                0.08,
+                0.11,
+                0.10571428571428572,
+                0.10428571428571429,
+                0.09714285714285714,
+                0.10714285714285714,
+                0.09,
+                0.09571428571428571,
+                0.10142857142857142
+              ],
+              [
+                0.09428571428571429,
+                0.08714285714285715,
+                0.09285714285714286,
+                0.10857142857142857,
+                0.09428571428571429,
+                0.10142857142857142,
+                0.1,
+                0.09142857142857143,
+                0.11428571428571428,
+                0.11571428571428571
+              ]
+            ],
+            "fair_box_probability": 0.0012
+          },
+          "position_cold_top_30": {
+            "numbers": [
+              9,
+              0,
+              2,
+              5
+            ],
+            "forecast_by_position": [
+              [
+                0.09979087843895781,
+                0.0957160481113243,
+                0.10443477040289965,
+                0.093857307131467,
+                0.0957160481113243,
+                0.10203365012031206,
+                0.09979087843895781,
+                0.09979087843895781,
+                0.10443477040289965,
+                0.10443477040289965
+              ],
+              [
+                0.10704949476023734,
+                0.10446960974561925,
+                0.10206768845152836,
+                0.0957479788963593,
+                0.09772237174952181,
+                0.09772237174952181,
+                0.0957479788963593,
+                0.0998241685836176,
+                0.0998241685836176,
+                0.0998241685836176
+              ],
+              [
+                0.10183136094273915,
+                0.10422772082866698,
+                0.10680163237795322,
+                0.0974961053862985,
+                0.10680163237795322,
+                0.09552628404201836,
+                0.09367122815216514,
+                0.10422772082866698,
+                0.09192020967723992,
+                0.0974961053862985
+              ],
+              [
+                0.1041586721244758,
+                0.09743151623777749,
+                0.1041586721244758,
+                0.09743151623777749,
+                0.1041586721244758,
+                0.10673087851072319,
+                0.09360917290551406,
+                0.09952705739896216,
+                0.1041586721244758,
+                0.08863517021134232
+              ]
+            ],
+            "fair_box_probability": 0.0024
+          },
+          "session_hier_sample_500": {
+            "numbers": [
+              6,
+              1,
+              8,
+              9
+            ],
+            "forecast_by_position": [
+              [
+                0.09428571428571428,
+                0.10098522167487685,
+                0.0767487684729064,
+                0.10502463054187192,
+                0.1186206896551724,
+                0.09635467980295566,
+                0.10325123152709359,
+                0.10807881773399014,
+                0.07635467980295567,
+                0.12029556650246305
+              ],
+              [
+                0.08807881773399015,
+                0.09192118226600986,
+                0.08886699507389163,
+                0.1,
+                0.10403940886699507,
+                0.07625615763546797,
+                0.11399014778325123,
+                0.08807881773399015,
+                0.11881773399014778,
+                0.12995073891625614
+              ],
+              [
+                0.12532019704433495,
+                0.07999999999999999,
+                0.11862068965517239,
+                0.11802955665024628,
+                0.10748768472906402,
+                0.08581280788177338,
+                0.11477832512315268,
+                0.07103448275862068,
+                0.09940886699507387,
+                0.07950738916256156
+              ],
+              [
+                0.0819704433497537,
+                0.08788177339901479,
+                0.09211822660098523,
+                0.09428571428571428,
+                0.09576354679802956,
+                0.1070935960591133,
+                0.09655172413793103,
+                0.08847290640394088,
+                0.12266009852216748,
+                0.13320197044334975
+              ]
+            ],
+            "fair_box_probability": 0.0024
+          },
+          "position_cold_sample_1000": {
+            "numbers": [
+              8,
+              0,
+              5,
+              4
+            ],
+            "forecast_by_position": [
+              [
+                0.09469000483122417,
+                0.10052844285037349,
+                0.10865989281606424,
+                0.09469000483122417,
+                0.09927440070961571,
+                0.09846398388163423,
+                0.09767309570139181,
+                0.09767309570139181,
+                0.10865989281606424,
+                0.09968718586101621
+              ],
+              [
+                0.10376633008517754,
+                0.1019457268135486,
+                0.10284394440497469,
+                0.09479646141152066,
+                0.09700990653964155,
+                0.10021770796526008,
+                0.10021770796526008,
+                0.10618545052715458,
+                0.09857468341137965,
+                0.09444208087608268
+              ],
+              [
+                0.09513291116890278,
+                0.10769589259126812,
+                0.0973716389050948,
+                0.09895502140797688,
+                0.09477459384609556,
+                0.09895502140797688,
+                0.09895502140797688,
+                0.10061824749197662,
+                0.10517339052048702,
+                0.10236826125224444
+              ],
+              [
+                0.09939018355941678,
+                0.10330638546614464,
+                0.1023961793054749,
+                0.09515885598466396,
+                0.10284826176550166,
+                0.10424130393837186,
+                0.10064568827835976,
+                0.1023961793054749,
+                0.0955213672249624,
+                0.09409559517162919
+              ]
+            ],
+            "fair_box_probability": 0.0024
           }
         },
         "result": null
@@ -58935,6 +60607,50 @@
                 "log_score_gain_vs_fair": 0.018473938
               }
             }
+          },
+          "7": {
+            "offset_draws": 7,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              2,
+              1,
+              1,
+              4
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.7177130207
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1715092875
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -1.1702853402
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.2169578605
+              }
+            }
           }
         }
       },
@@ -59532,6 +61248,50 @@
                 "any_order_including_straight": false,
                 "fireball_any_order": false,
                 "log_score_gain_vs_fair": -0.1608539811
+              }
+            }
+          },
+          "5": {
+            "offset_draws": 5,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Day",
+            "actual_numbers": [
+              4,
+              1,
+              0,
+              3,
+              4
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": true,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.224595325
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0646855758
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.4073764755
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.029073027
               }
             }
           }
@@ -60133,6 +61893,50 @@
                 "log_score_gain_vs_fair": 0.0225310149
               }
             }
+          },
+          "5": {
+            "offset_draws": 5,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              2,
+              1,
+              1,
+              4
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.7011837187
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1489799496
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -1.1279206766
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.2211985774
+              }
+            }
           }
         }
       },
@@ -60688,6 +62492,50 @@
                 "log_score_gain_vs_fair": 0.0225310149
               }
             }
+          },
+          "3": {
+            "offset_draws": 3,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Day",
+            "actual_numbers": [
+              4,
+              1,
+              0,
+              3,
+              4
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": true,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.2134220244
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0445780351
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.3799977769
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0289515697
+              }
+            }
           }
         }
       },
@@ -61199,6 +63047,94 @@
                 "log_score_gain_vs_fair": 0.0182423585
               }
             }
+          },
+          "2": {
+            "offset_draws": 2,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Day",
+            "actual_numbers": [
+              4,
+              1,
+              0,
+              3,
+              4
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": true,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.2022868482
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0456220305
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1039074463
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0281825376
+              }
+            }
+          },
+          "3": {
+            "offset_draws": 3,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              2,
+              1,
+              1,
+              4
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.6831652132
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1038018982
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -1.1641824078
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.2256462665
+              }
+            }
           }
         }
       },
@@ -61666,6 +63602,94 @@
                 "log_score_gain_vs_fair": 0.0182423585
               }
             }
+          },
+          "1": {
+            "offset_draws": 1,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Day",
+            "actual_numbers": [
+              4,
+              1,
+              0,
+              3,
+              4
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": true,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.2022868482
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0456220305
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.3519368467
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0281825376
+              }
+            }
+          },
+          "2": {
+            "offset_draws": 2,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              2,
+              1,
+              1,
+              4
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.6831652132
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1038018982
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.9036657646
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.2256462665
+              }
+            }
           }
         }
       },
@@ -62044,7 +64068,141 @@
             "fair_box_probability": 0.0003
           }
         },
-        "result": null
+        "result": {
+          "date": "2026-12-06",
+          "stream": "Day",
+          "official_numbers": [
+            4,
+            1,
+            0,
+            3,
+            4
+          ],
+          "official_fireball": 6,
+          "graded_at_utc": "2026-12-07T04:28:43.468261+00:00",
+          "methods": {
+            "random": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.0
+            },
+            "position_hot_top_500": {
+              "straight": false,
+              "any_order_including_straight": true,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.2022868482
+            },
+            "position_cold_top_30": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": -0.0456220305
+            },
+            "session_hier_sample_500": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.1039074463
+            },
+            "position_cold_sample_1000": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": -0.0281825376
+            }
+          }
+        },
+        "horizon_results": {
+          "0": {
+            "offset_draws": 0,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Day",
+            "actual_numbers": [
+              4,
+              1,
+              0,
+              3,
+              4
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": true,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.2022868482
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0456220305
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1039074463
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.0281825376
+              }
+            }
+          },
+          "1": {
+            "offset_draws": 1,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              2,
+              1,
+              1,
+              4
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.6831652132
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1038018982
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -1.1641824078
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.2256462665
+              }
+            }
+          }
+        }
       },
       {
         "id": "86efecb83a7d03dc",
@@ -62421,9 +64579,476 @@
             "fair_box_probability": 0.0012
           }
         },
+        "result": {
+          "date": "2026-12-06",
+          "stream": "Night",
+          "official_numbers": [
+            6,
+            2,
+            1,
+            1,
+            4
+          ],
+          "official_fireball": 3,
+          "graded_at_utc": "2026-12-07T04:28:43.468261+00:00",
+          "methods": {
+            "random": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.0
+            },
+            "position_hot_top_500": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": -0.6996945152
+            },
+            "position_cold_top_30": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.1034398869
+            },
+            "session_hier_sample_500": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": -0.9497224419
+            },
+            "position_cold_sample_1000": {
+              "straight": false,
+              "any_order_including_straight": false,
+              "fireball_any_order": false,
+              "log_score_gain_vs_fair": 0.2299800325
+            }
+          }
+        },
+        "horizon_results": {
+          "0": {
+            "offset_draws": 0,
+            "actual_date": "2026-12-06",
+            "actual_stream": "Night",
+            "actual_numbers": [
+              6,
+              2,
+              1,
+              1,
+              4
+            ],
+            "methods": {
+              "random": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.0
+              },
+              "position_hot_top_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.6996945152
+              },
+              "position_cold_top_30": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.1034398869
+              },
+              "session_hier_sample_500": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": -0.9497224419
+              },
+              "position_cold_sample_1000": {
+                "straight": false,
+                "any_order_including_straight": false,
+                "fireball_any_order": false,
+                "log_score_gain_vs_fair": 0.2299800325
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "0b3a8aa7cee22073",
+        "version": "val_prospective_one_pick_v1",
+        "created_at_utc": "2026-12-07T04:28:43.468261+00:00",
+        "target": {
+          "game": "pick5",
+          "date": "2026-12-07",
+          "stream": "Day",
+          "draw_at_utc": "2026-12-07T18:59:00+00:00",
+          "wagers_close_utc": "2026-12-07T18:53:00+00:00"
+        },
+        "training_draws_available": 2562,
+        "training_latest_date": "2026-12-06",
+        "predictions": {
+          "random": {
+            "numbers": [
+              2,
+              6,
+              5,
+              7,
+              3
+            ],
+            "forecast_by_position": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ],
+            "fair_box_probability": 0.0012
+          },
+          "position_hot_top_500": {
+            "numbers": [
+              4,
+              0,
+              0,
+              3,
+              1
+            ],
+            "forecast_by_position": [
+              [
+                0.10571428571428572,
+                0.10428571428571429,
+                0.1,
+                0.09285714285714286,
+                0.12714285714285714,
+                0.10857142857142857,
+                0.08428571428571428,
+                0.08714285714285715,
+                0.10285714285714286,
+                0.08714285714285715
+              ],
+              [
+                0.12571428571428572,
+                0.08857142857142856,
+                0.08714285714285715,
+                0.10428571428571429,
+                0.09,
+                0.11428571428571428,
+                0.1,
+                0.09571428571428571,
+                0.10714285714285714,
+                0.08714285714285715
+              ],
+              [
+                0.11285714285714285,
+                0.08142857142857143,
+                0.10714285714285714,
+                0.1,
+                0.11285714285714285,
+                0.1,
+                0.09285714285714286,
+                0.09714285714285714,
+                0.09285714285714286,
+                0.10285714285714286
+              ],
+              [
+                0.09428571428571429,
+                0.09857142857142857,
+                0.09714285714285714,
+                0.11285714285714285,
+                0.09857142857142857,
+                0.08571428571428572,
+                0.10428571428571429,
+                0.10571428571428572,
+                0.10571428571428572,
+                0.09714285714285714
+              ],
+              [
+                0.09428571428571429,
+                0.11571428571428571,
+                0.1,
+                0.09285714285714286,
+                0.09142857142857143,
+                0.10714285714285714,
+                0.09571428571428571,
+                0.09857142857142857,
+                0.10142857142857142,
+                0.10285714285714286
+              ]
+            ],
+            "fair_box_probability": 0.0006
+          },
+          "position_cold_top_30": {
+            "numbers": [
+              3,
+              5,
+              9,
+              9,
+              7
+            ],
+            "forecast_by_position": [
+              [
+                0.1019183807670169,
+                0.09375127474820608,
+                0.09560791587306025,
+                0.10689289953962193,
+                0.1019183807670169,
+                0.10431678845839727,
+                0.1019183807670169,
+                0.09560791587306025,
+                0.09375127474820608,
+                0.10431678845839727
+              ],
+              [
+                0.10208755898971014,
+                0.10208755898971014,
+                0.09576661911344811,
+                0.10208755898971014,
+                0.09774139634142276,
+                0.10448994788985255,
+                0.09576661911344811,
+                0.09774139634142276,
+                0.09774139634142276,
+                0.10448994788985255
+              ],
+              [
+                0.09207488909392053,
+                0.10200271842294642,
+                0.09382885410821123,
+                0.09976062664214289,
+                0.09976062664214289,
+                0.10200271842294642,
+                0.10440311080130016,
+                0.09976062664214289,
+                0.10200271842294642,
+                0.10440311080130016
+              ],
+              [
+                0.099876249833894,
+                0.099876249833894,
+                0.099876249833894,
+                0.09777335642961385,
+                0.10212094021312879,
+                0.10212094021312879,
+                0.09777335642961385,
+                0.09393760233840485,
+                0.10212094021312879,
+                0.10452411466129886
+              ],
+              [
+                0.09971995458753458,
+                0.09971995458753458,
+                0.10436054602232156,
+                0.1019611322754498,
+                0.09762035197804533,
+                0.09971995458753458,
+                0.1019611322754498,
+                0.10693773769993897,
+                0.09762035197804533,
+                0.0903788840081455
+              ]
+            ],
+            "fair_box_probability": 0.0006
+          },
+          "session_hier_sample_500": {
+            "numbers": [
+              8,
+              8,
+              4,
+              1,
+              9
+            ],
+            "forecast_by_position": [
+              [
+                0.09044334975369459,
+                0.10403940886699507,
+                0.10344827586206896,
+                0.07832512315270937,
+                0.1451231527093596,
+                0.121871921182266,
+                0.09783251231527093,
+                0.06374384236453202,
+                0.10729064039408867,
+                0.08788177339901479
+              ],
+              [
+                0.14492610837438424,
+                0.09497536945812811,
+                0.08443349753694583,
+                0.10403940886699509,
+                0.07448275862068968,
+                0.1226600985221675,
+                0.08965517241379312,
+                0.08906403940886702,
+                0.11133004926108377,
+                0.08443349753694583
+              ],
+              [
+                0.10522167487684729,
+                0.052610837438423645,
+                0.11477832512315271,
+                0.10344827586206896,
+                0.12591133004926108,
+                0.11724137931034483,
+                0.09211822660098523,
+                0.08236453201970444,
+                0.09901477832512316,
+                0.10729064039408867
+              ],
+              [
+                0.09576354679802956,
+                0.0929064039408867,
+                0.0858128078817734,
+                0.11211822660098522,
+                0.11704433497536947,
+                0.08078817733990148,
+                0.10748768472906403,
+                0.08354679802955665,
+                0.13527093596059114,
+                0.08926108374384237
+              ],
+              [
+                0.08886699507389163,
+                0.10216748768472905,
+                0.10344827586206896,
+                0.0852216748768473,
+                0.08157635467980295,
+                0.13891625615763548,
+                0.08216748768472906,
+                0.1135960591133005,
+                0.10019704433497537,
+                0.1038423645320197
+              ]
+            ],
+            "fair_box_probability": 0.0006
+          },
+          "position_cold_sample_1000": {
+            "numbers": [
+              3,
+              5,
+              9,
+              8,
+              4
+            ],
+            "forecast_by_position": [
+              [
+                0.10049432646688887,
+                0.10269358748711226,
+                0.09360802736049564,
+                0.10553357701671841,
+                0.09160904911557012,
+                0.09574384651606636,
+                0.10224218491731482,
+                0.10361462464778137,
+                0.09843056811453109,
+                0.10603020835752107
+              ],
+              [
+                0.09221574761282926,
+                0.10356371477905789,
+                0.10648157341557915,
+                0.09838220537309257,
+                0.10648157341557915,
+                0.09061187313123975,
+                0.09960439143142835,
+                0.10002202173870352,
+                0.10219194938126151,
+                0.10044494972122892
+              ],
+              [
+                0.09741797594080656,
+                0.10522344023935049,
+                0.10153023231542693,
+                0.0982004622134041,
+                0.09411470608062976,
+                0.09941036980458681,
+                0.10332736709581838,
+                0.09703368262451952,
+                0.10473965174462713,
+                0.09900211194083017
+              ],
+              [
+                0.09950899971725896,
+                0.10119571306045631,
+                0.1003417255297512,
+                0.09829789171730305,
+                0.09910033680081486,
+                0.10581887911661973,
+                0.10076600533137604,
+                0.09829789171730305,
+                0.09674979667260056,
+                0.09992276033651619
+              ],
+              [
+                0.10103000322728035,
+                0.09621625358656465,
+                0.10419501827195356,
+                0.10372460946648476,
+                0.10564559876436996,
+                0.09235901230664269,
+                0.09659136710892086,
+                0.09774359115957224,
+                0.10103000322728035,
+                0.10146454288093064
+              ]
+            ],
+            "fair_box_probability": 0.0012
+          }
+        },
         "result": null
       }
     ]
   },
-  "last_run_utc": "2026-12-06T21:26:56.939913+00:00"
+  "last_run_utc": "2026-12-07T04:28:43.468261+00:00"
 }
