@@ -1323,6 +1323,100 @@
             "model_log_gain_vs_fair": 0.0
           }
         }
+      },
+      {
+        "id": "980d904323c403fd43e7",
+        "created_utc": "2026-12-07T02:44:44.743432+00:00",
+        "target": {
+          "game": "pick3",
+          "date": "2026-12-06",
+          "stream": "Night",
+          "draw_at_utc": "2026-12-07T04:00:00+00:00",
+          "wagers_close_utc": "2026-12-07T03:45:00+00:00"
+        },
+        "forecast": {
+          "model_version": "day_night_conditional_box_v1",
+          "evidence_start": "2024-01-01",
+          "past_draws": 2141,
+          "latest_training_draw": {
+            "date": "2026-12-06",
+            "stream": "Day",
+            "numbers": [
+              7,
+              8,
+              2
+            ]
+          },
+          "selected_expert": null,
+          "diagnostics": {
+            "epoch": 0,
+            "threshold": 7.783224016336037,
+            "paired": 1070,
+            "experts": {
+              "presence": {
+                "log_e": -11.734460507249075,
+                "avg": -0.022703302932827494,
+                "first": -0.029436916713296197,
+                "second": -0.01596968915235879,
+                "improvement_vs_pooled": -0.015612565710191378,
+                "pooled_first": -0.019572381641106685,
+                "pooled_second": -0.011652749779276073,
+                "passed": false
+              },
+              "tokens": {
+                "log_e": -9.309269715704069,
+                "avg": -0.016420014671795363,
+                "first": -0.017646273121014317,
+                "second": -0.01519375622257641,
+                "improvement_vs_pooled": -0.009329277449159248,
+                "pooled_first": -0.007781738048824804,
+                "pooled_second": -0.010876816849493692,
+                "passed": false
+              }
+            },
+            "last_day": "2026-12-06",
+            "warmup_pairs": 0,
+            "current_epoch_pairs": 1070,
+            "selected_expert": null,
+            "revision": "day_night_conditional_box_v1"
+          },
+          "selected_joint_forecast": null,
+          "candidate_tickets": [
+            [
+              1,
+              4,
+              6
+            ],
+            [
+              1,
+              6,
+              9
+            ],
+            [
+              1,
+              7,
+              9
+            ]
+          ],
+          "random_control_tickets": [
+            [
+              0,
+              3,
+              6
+            ],
+            [
+              3,
+              4,
+              9
+            ],
+            [
+              4,
+              6,
+              8
+            ]
+          ]
+        },
+        "result": null
       }
     ],
     "pick4": [
@@ -2741,6 +2835,107 @@
             "model_log_gain_vs_fair": 0.0
           }
         }
+      },
+      {
+        "id": "14dde7102461ef43ce12",
+        "created_utc": "2026-12-07T02:44:44.743432+00:00",
+        "target": {
+          "game": "pick4",
+          "date": "2026-12-06",
+          "stream": "Night",
+          "draw_at_utc": "2026-12-07T04:00:00+00:00",
+          "wagers_close_utc": "2026-12-07T03:45:00+00:00"
+        },
+        "forecast": {
+          "model_version": "day_night_conditional_box_v1",
+          "evidence_start": "2024-01-01",
+          "past_draws": 2141,
+          "latest_training_draw": {
+            "date": "2026-12-06",
+            "stream": "Day",
+            "numbers": [
+              0,
+              9,
+              6,
+              2
+            ]
+          },
+          "selected_expert": null,
+          "diagnostics": {
+            "epoch": 0,
+            "threshold": 7.783224016336037,
+            "paired": 1070,
+            "experts": {
+              "presence": {
+                "log_e": -10.820509016696313,
+                "avg": -0.018118357594136915,
+                "first": -0.011695068208954051,
+                "second": -0.024541646979319775,
+                "improvement_vs_pooled": -0.008663913914290028,
+                "pooled_first": -0.00419853424467106,
+                "pooled_second": -0.013129293583908996,
+                "passed": false
+              },
+              "tokens": {
+                "log_e": -11.14830439931351,
+                "avg": -0.012189779186479404,
+                "first": -0.007978344616112798,
+                "second": -0.01640121375684601,
+                "improvement_vs_pooled": -0.002735335506632519,
+                "pooled_first": -0.000481810651829806,
+                "pooled_second": -0.004988860361435232,
+                "passed": false
+              }
+            },
+            "last_day": "2026-12-06",
+            "warmup_pairs": 0,
+            "current_epoch_pairs": 1070,
+            "selected_expert": null,
+            "revision": "day_night_conditional_box_v1"
+          },
+          "selected_joint_forecast": null,
+          "candidate_tickets": [
+            [
+              1,
+              2,
+              8,
+              9
+            ],
+            [
+              2,
+              5,
+              8,
+              9
+            ],
+            [
+              3,
+              5,
+              8,
+              9
+            ]
+          ],
+          "random_control_tickets": [
+            [
+              1,
+              2,
+              3,
+              7
+            ],
+            [
+              1,
+              4,
+              6,
+              9
+            ],
+            [
+              2,
+              3,
+              4,
+              9
+            ]
+          ]
+        },
+        "result": null
       }
     ],
     "pick5": [
@@ -4255,8 +4450,116 @@
             "model_log_gain_vs_fair": 0.0
           }
         }
+      },
+      {
+        "id": "4c0b9184ee13f5dcfda8",
+        "created_utc": "2026-12-07T02:44:44.743432+00:00",
+        "target": {
+          "game": "pick5",
+          "date": "2026-12-06",
+          "stream": "Night",
+          "draw_at_utc": "2026-12-07T04:00:00+00:00",
+          "wagers_close_utc": "2026-12-07T03:45:00+00:00"
+        },
+        "forecast": {
+          "model_version": "day_night_conditional_box_v1",
+          "evidence_start": "2024-01-01",
+          "past_draws": 2141,
+          "latest_training_draw": {
+            "date": "2026-12-06",
+            "stream": "Day",
+            "numbers": [
+              4,
+              1,
+              0,
+              3,
+              4
+            ]
+          },
+          "selected_expert": null,
+          "diagnostics": {
+            "epoch": 0,
+            "threshold": 7.783224016336037,
+            "paired": 1070,
+            "experts": {
+              "presence": {
+                "log_e": -11.187128021259719,
+                "avg": -0.009154348322489453,
+                "first": -0.007026014953073989,
+                "second": -0.011282681691904916,
+                "improvement_vs_pooled": -0.0036925482692963365,
+                "pooled_first": -0.00806680527595447,
+                "pooled_second": 0.0006817087373617969,
+                "passed": false
+              },
+              "tokens": {
+                "log_e": -4.669964440345575,
+                "avg": -0.008697180560491157,
+                "first": -0.005626584912409726,
+                "second": -0.011767776208572589,
+                "improvement_vs_pooled": -0.003235380507298041,
+                "pooled_first": -0.006667375235290207,
+                "pooled_second": 0.0001966142206941246,
+                "passed": false
+              }
+            },
+            "last_day": "2026-12-06",
+            "warmup_pairs": 0,
+            "current_epoch_pairs": 1070,
+            "selected_expert": null,
+            "revision": "day_night_conditional_box_v1"
+          },
+          "selected_joint_forecast": null,
+          "candidate_tickets": [
+            [
+              0,
+              3,
+              6,
+              8,
+              9
+            ],
+            [
+              1,
+              2,
+              4,
+              7,
+              8
+            ],
+            [
+              2,
+              4,
+              5,
+              7,
+              9
+            ]
+          ],
+          "random_control_tickets": [
+            [
+              0,
+              2,
+              6,
+              8,
+              9
+            ],
+            [
+              2,
+              5,
+              6,
+              7,
+              8
+            ],
+            [
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          ]
+        },
+        "result": null
       }
     ]
   },
-  "last_run_utc": "2026-12-06T09:02:31.708024+00:00"
+  "last_run_utc": "2026-12-07T02:44:44.743432+00:00"
 }
