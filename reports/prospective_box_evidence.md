@@ -7,18 +7,18 @@ A full Any Order hit requires all digits including repetitions.
 
 | Game | Settled draws | Model Box wins | Random Box wins | Model paper net | Random paper net | Prospectively active | Mean log gain |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| pick3 | 13 | 0 | 0 | $-39 | $-39 | 0 | +0.000000 |
-| pick4 | 13 | 0 | 0 | $-39 | $-39 | 0 | +0.000000 |
-| pick5 | 13 | 0 | 0 | $-39 | $-39 | 0 | +0.000000 |
+| pick3 | 14 | 0 | 0 | $-42 | $-42 | 0 | +0.000000 |
+| pick4 | 14 | 0 | 0 | $-42 | $-42 | 0 | +0.000000 |
+| pick5 | 14 | 0 | 0 | $-42 | $-42 | 0 | +0.000000 |
 
-Latest frozen pick3: 2026-12-08 Day; saved 2026-12-08T08:22:17.006744+00:00.
-Model active: No — fair baseline; Box tickets: [[2, 3, 8], [3, 5, 9], [4, 7, 8]]; controls: [[0, 3, 6], [1, 3, 9], [3, 4, 9]].
+Latest frozen pick3: 2026-12-09 Day; saved 2026-12-09T07:46:38.847463+00:00.
+Model active: No — fair baseline; Box tickets: [[0, 4, 6], [0, 4, 9], [3, 4, 5]]; controls: [[0, 4, 8], [3, 6, 9], [4, 7, 8]].
 
-Latest frozen pick4: 2026-12-08 Day; saved 2026-12-08T08:22:17.006744+00:00.
-Model active: No — fair baseline; Box tickets: [[0, 5, 8, 9], [2, 4, 5, 6], [2, 6, 7, 9]]; controls: [[0, 2, 6, 8], [0, 4, 7, 9], [2, 3, 4, 5]].
+Latest frozen pick4: 2026-12-09 Day; saved 2026-12-09T07:46:38.847463+00:00.
+Model active: No — fair baseline; Box tickets: [[0, 2, 3, 6], [0, 5, 6, 8], [3, 4, 6, 8]]; controls: [[0, 1, 5, 6], [1, 6, 7, 8], [3, 5, 7, 8]].
 
-Latest frozen pick5: 2026-12-08 Day; saved 2026-12-08T08:22:17.006744+00:00.
-Model active: No — fair baseline; Box tickets: [[0, 3, 6, 7, 8], [1, 2, 5, 7, 9], [1, 4, 5, 7, 8]]; controls: [[0, 5, 6, 7, 9], [1, 2, 3, 4, 5], [1, 2, 3, 6, 9]].
+Latest frozen pick5: 2026-12-09 Day; saved 2026-12-09T07:46:38.847463+00:00.
+Model active: No — fair baseline; Box tickets: [[0, 1, 2, 4, 5], [0, 1, 2, 4, 9], [3, 4, 7, 8, 9]]; controls: [[0, 1, 4, 6, 7], [0, 1, 5, 8, 9], [0, 3, 6, 8, 9]].
 
 ## Promotion rule
 
