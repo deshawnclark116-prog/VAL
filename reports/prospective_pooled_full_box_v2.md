@@ -18,18 +18,18 @@ rotation-based v1 trial remains frozen and separate.
 
 | Game | Settled draws | Model BOX wins | Control BOX wins | Model $1 paper net | Control $1 paper net | Exact model | Exact control | Anytime evidence gate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| pick3 | 26 | 0 | 1 | $-78 | $2 | 0 | 0 | No |
+| pick3 | 27 | 0 | 1 | $-81 | $-1 | 0 | 0 | No |
 
-Latest frozen target for pick3: 2026-12-08 Day (saved 2026-12-08T08:23:16.297782+00:00).
-Pooled top digit (not an Any Order pick): 2; candidates: 026, 024, 027; independently seeded controls: 347, 357, 379.
-| pick4 | 26 | 0 | 0 | $-78 | $-78 | 0 | 0 | No |
+Latest frozen target for pick3: 2026-12-08 Night (saved 2026-12-09T00:12:49.085637+00:00).
+Pooled top digit (not an Any Order pick): 2; candidates: 026, 024, 027; independently seeded controls: 067, 157, 468.
+| pick4 | 27 | 0 | 0 | $-81 | $-81 | 0 | 0 | No |
 
-Latest frozen target for pick4: 2026-12-08 Day (saved 2026-12-08T08:23:16.297782+00:00).
-Pooled top digit (not an Any Order pick): 9; candidates: 3479, 4679, 4789; independently seeded controls: 1689, 2379, 2459.
-| pick5 | 26 | 0 | 0 | $-78 | $-78 | 0 | 0 | No |
+Latest frozen target for pick4: 2026-12-08 Night (saved 2026-12-09T00:12:49.085637+00:00).
+Pooled top digit (not an Any Order pick): 9; candidates: 3479, 4679, 4789; independently seeded controls: 1247, 1368, 1689.
+| pick5 | 27 | 0 | 0 | $-81 | $-81 | 0 | 0 | No |
 
-Latest frozen target for pick5: 2026-12-08 Day (saved 2026-12-08T08:23:16.297782+00:00).
-Pooled top digit (not an Any Order pick): 5; candidates: 04589, 04579, 04578; independently seeded controls: 01249, 02479, 12467.
+Latest frozen target for pick5: 2026-12-08 Night (saved 2026-12-09T00:12:49.085637+00:00).
+Pooled top digit (not an Any Order pick): 5; candidates: 04589, 04579, 04578; independently seeded controls: 02359, 12467, 13479.
 
 Fair e-value evidence threshold is log(60) with a
 three-game union-bound allocation; it begins at the first
