@@ -1,6 +1,6 @@
 # VAL next-draw report
 
-Updated: 2026-12-10T04:42:57.341553-05:00 · Eastern time
+Updated: 2026-12-10T22:32:57.522085-05:00 · Eastern time
 
 Paper picks for research. These weights are not proven winning probabilities.
 
@@ -14,9 +14,9 @@ Picks use previous completed results from ALL sessions of the same game: today's
 
 | Game | Target draw (ET) | Session | Batch | One prediction | Latest result used (ET) | Latest winning numbers used |
 | --- | --- | --- | --- | --- | --- | --- |
-| Pick 3 | 2026-12-10T13:59:00-05:00 | Day | #278 | **Paper:** `1 4 7` | 2026-12-09T23:00:00-05:00 | `1 8 2` (Night) |
-| Pick 4 | 2026-12-10T13:59:00-05:00 | Day | #279 | **Paper:** `3 5 6 8` | 2026-12-09T23:00:00-05:00 | `8 5 4 0` (Night) |
-| Pick 5 | 2026-12-10T13:59:00-05:00 | Day | #280 | **Paper:** `0 1 3 7 8` | 2026-12-09T23:00:00-05:00 | `9 2 5 6 9` (Night) |
+| Pick 3 | 2026-12-10T23:00:00-05:00 | Night | #285 | **Paper:** `1 4 7` | 2026-12-10T13:59:00-05:00 | `7 4 2` (Day) |
+| Pick 4 | 2026-12-10T23:00:00-05:00 | Night | #286 | **Paper:** `1 2 5 7` | 2026-12-10T13:59:00-05:00 | `5 6 6 3` (Day) |
+| Pick 5 | 2026-12-10T23:00:00-05:00 | Night | #287 | **Paper:** `0 1 3 8 9` | 2026-12-10T13:59:00-05:00 | `3 7 0 8 6` (Day) |
 | Cash 5 | 2026-12-10T23:00:00-05:00 | Main | #281 | **Primary:** `9 13 14 31 35` | 2026-12-09T23:00:00-05:00 | `19 28 31 40 45` (Main) |
 | Powerball | 2026-12-12T22:59:00-05:00 | Main | #282 | **Primary:** `19 30 36 38 55 + 23` | 2026-12-09T22:59:00-05:00 | `11 19 46 47 60 + 5` (Main) |
 | Mega Millions | 2026-12-11T23:00:00-05:00 | Main | #273 | **Primary:** `26 31 58 62 66 + 10` | 2026-12-08T23:00:00-05:00 | `29 32 42 45 57 + 15` (Main) |
@@ -31,9 +31,9 @@ Payout and net are **hypothetical** $1 Any Order paper-wagers using published no
 
 | Digit game | Settled batches | Model Box wins | Control Box wins | Model Straight | Control Straight | Model paper net | Control paper net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Pick 3 | 56 | 0 | 0 | 0 | 0 | $-56 | $-56 |
-| Pick 4 | 56 | 2 | 0 | 1 | 0 | $344 | $-56 |
-| Pick 5 | 56 | 0 | 0 | 0 | 0 | $-56 | $-56 |
+| Pick 3 | 57 | 0 | 0 | 0 | 0 | $-57 | $-57 |
+| Pick 4 | 57 | 2 | 0 | 1 | 0 | $343 | $-57 |
+| Pick 5 | 57 | 0 | 0 | 0 | 0 | $-57 | $-57 |
 
 ## Fallback watch — one original ticket per drawing
 
@@ -42,13 +42,13 @@ Only settled Pick 3/4/5 batches explicitly tagged as a no-signal fallback are in
 | Game | Fallback formula | Settled picks | Box wins | Random-control wins | Fair expected Box wins |
 | --- | --- | ---: | ---: | ---: | ---: |
 | Pick 3 | `digit_box_v3` | 1 | 0 | 0 | 0.0060 |
-| Pick 3 | `digit_box_v4` | 36 | 0 | 0 | 0.2160 |
+| Pick 3 | `digit_box_v4` | 37 | 0 | 0 | 0.2220 |
 | Pick 3 | `digit_conditional_v2` | 4 | 0 | 0 | 0.0240 |
 | Pick 4 | `digit_box_v3` | 1 | 0 | 0 | 0.0024 |
-| Pick 4 | `digit_box_v4` | 36 | 2 | 0 | 0.0864 |
+| Pick 4 | `digit_box_v4` | 37 | 2 | 0 | 0.0888 |
 | Pick 4 | `digit_conditional_v2` | 4 | 0 | 0 | 0.0060 |
 | Pick 5 | `digit_box_v3` | 1 | 0 | 0 | 0.0012 |
-| Pick 5 | `digit_box_v4` | 36 | 0 | 0 | 0.0432 |
+| Pick 5 | `digit_box_v4` | 37 | 0 | 0 | 0.0444 |
 | Pick 5 | `digit_conditional_v2` | 4 | 0 | 0 | 0.0042 |
 
 ## Other game results
@@ -70,9 +70,9 @@ Pending batches: 9. This report retains the original saved picks and controls; n
 
 | Game (all sessions) | Ensemble full Box wins | Random full Box wins | Ensemble exact wins | Random exact wins | Frequency p-value |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Pick 3 | 1 | 2 | 0 | 0 | 0.2747 |
-| Pick 4 | 2 | 1 | 0 | 0 | 0.8432 |
-| Pick 5 | 0 | 0 | 0 | 0 | 0.9750 |
+| Pick 3 | 0 | 0 | 0 | 0 | 0.2398 |
+| Pick 4 | 0 | 0 | 0 | 0 | 0.8342 |
+| Pick 5 | 0 | 0 | 0 | 0 | 0.9850 |
 | Cash 5 | — | — | 0 | 0 | 0.7612 |
 | Powerball | — | — | 0 | 0 | 0.7083 |
 | Mega Millions | — | — | 0 | 0 | 0.2907 |
@@ -89,4 +89,4 @@ Nine recurring games update from Virginia Lottery official downloads. Same-day P
 
 ### Update / analysis failures
 
-- Cash Pop: Waiting for latest completed After Hours result (2026-12-09T23:59:00-05:00); new picks withheld
+- Cash Pop: Waiting for latest completed Prime Time result (2026-12-10T21:00:00-05:00); new picks withheld
