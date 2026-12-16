@@ -1,6 +1,6 @@
 # VAL next-draw report
 
-Updated: 2026-12-15T00:13:25.312979-05:00 · Eastern time
+Updated: 2026-12-15T20:16:49.689246-05:00 · Eastern time
 
 Paper picks for research. These weights are not proven winning probabilities.
 
@@ -14,9 +14,9 @@ Picks use previous completed results from ALL sessions of the same game: today's
 
 | Game | Target draw (ET) | Session | Batch | One prediction | Latest result used (ET) | Latest winning numbers used |
 | --- | --- | --- | --- | --- | --- | --- |
-| Pick 3 | 2026-12-15T13:59:00-05:00 | Day | #314 | **Paper:** `2 3 6` | 2026-12-14T23:00:00-05:00 | `9 6 0` (Night) |
-| Pick 4 | 2026-12-15T13:59:00-05:00 | Day | #315 | **Paper:** `0 2 6 8` | 2026-12-14T23:00:00-05:00 | `0 3 1 0` (Night) |
-| Pick 5 | 2026-12-15T13:59:00-05:00 | Day | #316 | **Paper:** `1 2 3 4 6` | 2026-12-14T23:00:00-05:00 | `6 2 4 9 6` (Night) |
+| Pick 3 | 2026-12-15T23:00:00-05:00 | Night | #320 | **Paper:** `1 2 3` | 2026-12-15T13:59:00-05:00 | `1 2 8` (Day) |
+| Pick 4 | 2026-12-15T23:00:00-05:00 | Night | #321 | **Paper:** `0 2 6 7` | 2026-12-15T13:59:00-05:00 | `5 3 8 5` (Day) |
+| Pick 5 | 2026-12-15T23:00:00-05:00 | Night | #322 | **Paper:** `2 3 4 8 9` | 2026-12-15T13:59:00-05:00 | `6 2 5 8 9` (Day) |
 | Cash 5 | 2026-12-15T23:00:00-05:00 | Main | #317 | **Primary:** `16 19 31 42 44` | 2026-12-14T23:00:00-05:00 | `7 10 39 43 45` (Main) |
 | Powerball | 2026-12-16T22:59:00-05:00 | Main | #318 | **Primary:** `13 18 23 44 65 + 12` | 2026-12-14T22:59:00-05:00 | `1 2 49 55 56 + 11` (Main) |
 | Mega Millions | 2026-12-15T23:00:00-05:00 | Main | #297 | **Primary:** `4 36 50 65 67 + 16` | 2026-12-11T23:00:00-05:00 | `10 19 33 40 41 + 1` (Main) |
@@ -31,9 +31,9 @@ Payout and net are **hypothetical** $1 Any Order paper-wagers using published no
 
 | Digit game | Settled batches | Model Box wins | Control Box wins | Model Straight | Control Straight | Model paper net | Control paper net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Pick 3 | 63 | 0 | 0 | 0 | 0 | $-63 | $-63 |
-| Pick 4 | 63 | 2 | 0 | 1 | 0 | $337 | $-63 |
-| Pick 5 | 63 | 0 | 0 | 0 | 0 | $-63 | $-63 |
+| Pick 3 | 64 | 0 | 0 | 0 | 0 | $-64 | $-64 |
+| Pick 4 | 64 | 2 | 0 | 1 | 0 | $336 | $-64 |
+| Pick 5 | 64 | 0 | 0 | 0 | 0 | $-64 | $-64 |
 
 ## Fallback watch — one original ticket per drawing
 
@@ -42,13 +42,13 @@ Only settled Pick 3/4/5 batches explicitly tagged as a no-signal fallback are in
 | Game | Fallback formula | Settled picks | Box wins | Random-control wins | Fair expected Box wins |
 | --- | --- | ---: | ---: | ---: | ---: |
 | Pick 3 | `digit_box_v3` | 1 | 0 | 0 | 0.0060 |
-| Pick 3 | `digit_box_v4` | 43 | 0 | 0 | 0.2580 |
+| Pick 3 | `digit_box_v4` | 44 | 0 | 0 | 0.2640 |
 | Pick 3 | `digit_conditional_v2` | 4 | 0 | 0 | 0.0240 |
 | Pick 4 | `digit_box_v3` | 1 | 0 | 0 | 0.0024 |
-| Pick 4 | `digit_box_v4` | 43 | 2 | 0 | 0.1032 |
+| Pick 4 | `digit_box_v4` | 44 | 2 | 0 | 0.1056 |
 | Pick 4 | `digit_conditional_v2` | 4 | 0 | 0 | 0.0060 |
 | Pick 5 | `digit_box_v3` | 1 | 0 | 0 | 0.0012 |
-| Pick 5 | `digit_box_v4` | 43 | 0 | 0 | 0.0516 |
+| Pick 5 | `digit_box_v4` | 44 | 0 | 0 | 0.0528 |
 | Pick 5 | `digit_conditional_v2` | 4 | 0 | 0 | 0.0042 |
 
 ## Other game results
@@ -70,8 +70,8 @@ Pending batches: 9. This report retains the original saved picks and controls; n
 
 | Game (all sessions) | Ensemble full Box wins | Random full Box wins | Ensemble exact wins | Random exact wins | Frequency p-value |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Pick 3 | 0 | 0 | 0 | 0 | 0.1419 |
-| Pick 4 | 0 | 0 | 0 | 0 | 0.8312 |
+| Pick 3 | 0 | 0 | 0 | 0 | 0.1319 |
+| Pick 4 | 0 | 0 | 0 | 0 | 0.8132 |
 | Pick 5 | 0 | 0 | 0 | 0 | 0.9870 |
 | Cash 5 | — | — | 0 | 0 | 0.8761 |
 | Powerball | — | — | 0 | 0 | 0.7443 |
@@ -89,4 +89,4 @@ Nine recurring games update from Virginia Lottery official downloads. Same-day P
 
 ### Update / analysis failures
 
-- Cash Pop: Waiting for latest completed After Hours result (2026-12-14T23:59:00-05:00); new picks withheld
+- Cash Pop: Waiting for latest completed Rush Hour result (2026-12-15T17:00:00-05:00); new picks withheld
