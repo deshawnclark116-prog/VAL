@@ -1,6 +1,6 @@
 # VAL next-draw report
 
-Updated: 2026-12-18T01:38:29.709439-05:00 · Eastern time
+Updated: 2026-12-18T08:56:11.113027-05:00 · Eastern time
 
 Paper picks for research. These weights are not proven winning probabilities.
 
