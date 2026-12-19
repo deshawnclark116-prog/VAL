@@ -1,6 +1,6 @@
 # VAL next-draw report
 
-Updated: 2026-12-19T03:01:47.753932-05:00 · Eastern time
+Updated: 2026-12-19T09:14:27.784665-05:00 · Eastern time
 
 Paper picks for research. These weights are not proven winning probabilities.
 
@@ -89,4 +89,4 @@ Nine recurring games update from Virginia Lottery official downloads. Same-day P
 
 ### Update / analysis failures
 
-- Cash Pop: Waiting for latest completed After Hours result (2026-12-18T23:59:00-05:00); new picks withheld
+- Cash Pop: Waiting for latest completed Coffee Break result (2026-12-19T09:00:00-05:00); new picks withheld
