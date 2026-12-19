@@ -11,6 +11,15 @@ A full Any Order hit requires all digits including repetitions.
 | pick4 | 17 | 0 | 0 | $-51 | $-51 | 0 | +0.000000 |
 | pick5 | 17 | 0 | 0 | $-51 | $-51 | 0 | +0.000000 |
 
+Latest frozen pick3: 2026-12-19 Night; saved 2026-12-19T23:56:48.483893+00:00.
+Model active: No — fair baseline; Box tickets: [[0, 3, 9], [0, 6, 8], [0, 6, 9]]; controls: [[0, 5, 6], [3, 7, 9], [6, 7, 9]].
+
+Latest frozen pick4: 2026-12-19 Night; saved 2026-12-19T23:56:48.483893+00:00.
+Model active: No — fair baseline; Box tickets: [[0, 1, 7, 9], [0, 3, 5, 9], [2, 5, 6, 8]]; controls: [[0, 3, 6, 7], [1, 3, 4, 5], [2, 6, 7, 8]].
+
+Latest frozen pick5: 2026-12-19 Night; saved 2026-12-19T23:56:48.483893+00:00.
+Model active: No — fair baseline; Box tickets: [[0, 1, 4, 6, 9], [0, 2, 3, 8, 9], [2, 3, 6, 8, 9]]; controls: [[0, 1, 3, 7, 9], [0, 2, 3, 5, 8], [1, 3, 4, 5, 7]].
+
 ## Promotion rule
 
 Only future Night drawings that were unknown when the model was
