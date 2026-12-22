@@ -1,6 +1,6 @@
 # VAL next-draw report
 
-Updated: 2026-12-21T14:00:38.611593-05:00 · Eastern time
+Updated: 2026-12-21T20:28:20.375875-05:00 · Eastern time
 
 Paper picks for research. These weights are not proven winning probabilities.
 
@@ -14,6 +14,9 @@ Picks use previous completed results from ALL sessions of the same game: today's
 
 | Game | Target draw (ET) | Session | Batch | One prediction | Latest result used (ET) | Latest winning numbers used |
 | --- | --- | --- | --- | --- | --- | --- |
+| Pick 3 | 2026-12-21T23:00:00-05:00 | Night | #374 | **Paper:** `4 6 7` | 2026-12-21T13:59:00-05:00 | `7 7 1` (Day) |
+| Pick 4 | 2026-12-21T23:00:00-05:00 | Night | #375 | **Paper:** `0 1 5 8` | 2026-12-21T13:59:00-05:00 | `6 9 5 4` (Day) |
+| Pick 5 | 2026-12-21T23:00:00-05:00 | Night | #376 | **Paper:** `2 4 6 7 9` | 2026-12-21T13:59:00-05:00 | `6 2 9 6 8` (Day) |
 | Cash 5 | 2026-12-21T23:00:00-05:00 | Main | #372 | **Primary:** `9 21 23 24 40` | 2026-12-20T23:00:00-05:00 | `2 17 29 38 41` (Main) |
 | Powerball | 2026-12-21T22:59:00-05:00 | Main | #363 | **Primary:** `9 14 17 38 49 + 13` | 2026-12-19T22:59:00-05:00 | `6 50 54 58 66 + 25` (Main) |
 | Mega Millions | 2026-12-22T23:00:00-05:00 | Main | #354 | **Primary:** `6 18 19 41 53 + 14` | 2026-12-18T23:00:00-05:00 | `17 48 50 55 70 + 13` (Main) |
@@ -28,9 +31,9 @@ Payout and net are **hypothetical** $1 Any Order paper-wagers using published no
 
 | Digit game | Settled batches | Model Box wins | Control Box wins | Model Straight | Control Straight | Model paper net | Control paper net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Pick 3 | 75 | 0 | 0 | 0 | 0 | $-75 | $-75 |
-| Pick 4 | 75 | 2 | 0 | 1 | 0 | $325 | $-75 |
-| Pick 5 | 75 | 0 | 0 | 0 | 0 | $-75 | $-75 |
+| Pick 3 | 76 | 0 | 0 | 0 | 0 | $-76 | $-76 |
+| Pick 4 | 76 | 2 | 0 | 1 | 0 | $324 | $-76 |
+| Pick 5 | 76 | 0 | 0 | 0 | 0 | $-76 | $-76 |
 
 ## Fallback watch — one original ticket per drawing
 
@@ -39,13 +42,13 @@ Only settled Pick 3/4/5 batches explicitly tagged as a no-signal fallback are in
 | Game | Fallback formula | Settled picks | Box wins | Random-control wins | Fair expected Box wins |
 | --- | --- | ---: | ---: | ---: | ---: |
 | Pick 3 | `digit_box_v3` | 1 | 0 | 0 | 0.0060 |
-| Pick 3 | `digit_box_v4` | 55 | 0 | 0 | 0.3300 |
+| Pick 3 | `digit_box_v4` | 56 | 0 | 0 | 0.3360 |
 | Pick 3 | `digit_conditional_v2` | 4 | 0 | 0 | 0.0240 |
 | Pick 4 | `digit_box_v3` | 1 | 0 | 0 | 0.0024 |
-| Pick 4 | `digit_box_v4` | 55 | 2 | 0 | 0.1320 |
+| Pick 4 | `digit_box_v4` | 56 | 2 | 0 | 0.1344 |
 | Pick 4 | `digit_conditional_v2` | 4 | 0 | 0 | 0.0060 |
 | Pick 5 | `digit_box_v3` | 1 | 0 | 0 | 0.0012 |
-| Pick 5 | `digit_box_v4` | 55 | 0 | 0 | 0.0660 |
+| Pick 5 | `digit_box_v4` | 56 | 0 | 0 | 0.0672 |
 | Pick 5 | `digit_conditional_v2` | 4 | 0 | 0 | 0.0042 |
 
 ## Other game results
@@ -67,6 +70,9 @@ Pending batches: 9. This report retains the original saved picks and controls; n
 
 | Game (all sessions) | Ensemble full Box wins | Random full Box wins | Ensemble exact wins | Random exact wins | Frequency p-value |
 | --- | ---: | ---: | ---: | ---: | ---: |
+| Pick 3 | 0 | 0 | 0 | 0 | 0.1748 |
+| Pick 4 | 0 | 0 | 0 | 0 | 0.8941 |
+| Pick 5 | 0 | 0 | 0 | 0 | 0.8901 |
 | Cash 5 | — | — | 0 | 0 | 0.8871 |
 | Powerball | — | — | 0 | 0 | 0.7343 |
 | Mega Millions | — | — | 0 | 0 | 0.1449 |
@@ -83,7 +89,4 @@ Nine recurring games update from Virginia Lottery official downloads. Same-day P
 
 ### Update / analysis failures
 
-- Pick 3: Waiting for latest completed Day result (2026-12-21T13:59:00-05:00); new picks withheld
-- Pick 4: Waiting for latest completed Day result (2026-12-21T13:59:00-05:00); new picks withheld
-- Pick 5: Waiting for latest completed Day result (2026-12-21T13:59:00-05:00); new picks withheld
-- Cash Pop: Waiting for latest completed Lunch Break result (2026-12-21T12:00:00-05:00); new picks withheld
+- Cash Pop: Waiting for latest completed Rush Hour result (2026-12-21T17:00:00-05:00); new picks withheld
