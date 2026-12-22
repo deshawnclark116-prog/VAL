@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:49:51.131501+00:00",
+  "generated_at": "2026-12-22T21:59:45.996314+00:00",
   "games": [
     {
       "game": "pick3",
@@ -7,6 +7,60 @@
         "results": [
           {
             "method": "random",
+            "draws": 100,
+            "tickets": 100,
+            "exact": 0,
+            "average_matches": 0.35,
+            "ci95": [
+              0.23726880098072567,
+              0.4627311990192743
+            ],
+            "bonus_matches": 0,
+            "box_wins": 0,
+            "box_tickets": 99,
+            "box_spend_usd": 99,
+            "box_payout_usd": 0,
+            "box_net_usd": -99,
+            "box_fair_expected_wins": 0.5280000000000004
+          },
+          {
+            "method": "frequency",
+            "draws": 100,
+            "tickets": 100,
+            "exact": 0,
+            "average_matches": 0.37,
+            "ci95": [
+              0.256309077501386,
+              0.483690922498614
+            ],
+            "bonus_matches": 0,
+            "box_wins": 2,
+            "box_tickets": 99,
+            "box_spend_usd": 99,
+            "box_payout_usd": 160,
+            "box_net_usd": 61,
+            "box_fair_expected_wins": 0.5220000000000004
+          },
+          {
+            "method": "recent",
+            "draws": 100,
+            "tickets": 100,
+            "exact": 0,
+            "average_matches": 0.24,
+            "ci95": [
+              0.15137755488716315,
+              0.32862244511283684
+            ],
+            "bonus_matches": 0,
+            "box_wins": 0,
+            "box_tickets": 99,
+            "box_spend_usd": 99,
+            "box_payout_usd": 0,
+            "box_net_usd": -99,
+            "box_fair_expected_wins": 0.4950000000000004
+          },
+          {
+            "method": "cold",
             "draws": 100,
             "tickets": 100,
             "exact": 0,
@@ -24,25 +78,43 @@
             "box_fair_expected_wins": 0.5280000000000004
           },
           {
-            "method": "frequency",
+            "method": "ensemble",
             "draws": 100,
             "tickets": 100,
             "exact": 0,
             "average_matches": 0.35,
             "ci95": [
-              0.23726880098072567,
-              0.4627311990192743
+              0.24076519591154827,
+              0.4592348040884517
             ],
             "bonus_matches": 0,
-            "box_wins": 0,
+            "box_wins": 1,
             "box_tickets": 99,
             "box_spend_usd": 99,
-            "box_payout_usd": 0,
-            "box_net_usd": -99,
-            "box_fair_expected_wins": 0.5220000000000004
-          },
+            "box_payout_usd": 80,
+            "box_net_usd": -19,
+            "box_fair_expected_wins": 0.5160000000000003
+          }
+        ],
+        "from_draw": "2026-11-03T04:00:00+00:00",
+        "to_draw": "2026-12-22T18:59:00+00:00",
+        "expected_matches": 0.3,
+        "note": "Chronological rolling test, uses earlier draws only. Digit games now report complete Any Order (Box) matches, distinct permutation counts, and hypothetical $1 Any Order payout/net; these are paper comparisons, not purchased wagers. Box payouts exclude FIREBALL, Combo, and 50/50. A ticket with all digits identical is not a valid Box play. Other games still use their own full-draw exact rules. Partial positions are never a win."
+      },
+      "frequency_check": {
+        "trials": 1000,
+        "draws": 200,
+        "statistic": 13.633333333333333,
+        "p_value": 0.15784215784215785,
+        "note": "Tests aggregate number-frequency dispersion against fair simulated draws. A small p-value is a reason to investigate data quality, not a prediction or proof of bias. Multiple tests can produce small p-values by chance."
+      }
+    },
+    {
+      "game": "pick4",
+      "backtest": {
+        "results": [
           {
-            "method": "recent",
+            "method": "random",
             "draws": 100,
             "tickets": 100,
             "exact": 0,
@@ -57,78 +129,6 @@
             "box_spend_usd": 100,
             "box_payout_usd": 0,
             "box_net_usd": -100,
-            "box_fair_expected_wins": 0.5070000000000003
-          },
-          {
-            "method": "cold",
-            "draws": 100,
-            "tickets": 100,
-            "exact": 0,
-            "average_matches": 0.33,
-            "ci95": [
-              0.21837573125105197,
-              0.44162426874894806
-            ],
-            "bonus_matches": 0,
-            "box_wins": 0,
-            "box_tickets": 99,
-            "box_spend_usd": 99,
-            "box_payout_usd": 0,
-            "box_net_usd": -99,
-            "box_fair_expected_wins": 0.5280000000000004
-          },
-          {
-            "method": "ensemble",
-            "draws": 100,
-            "tickets": 100,
-            "exact": 0,
-            "average_matches": 0.3,
-            "ci95": [
-              0.19032205087050302,
-              0.40967794912949695
-            ],
-            "bonus_matches": 0,
-            "box_wins": 0,
-            "box_tickets": 99,
-            "box_spend_usd": 99,
-            "box_payout_usd": 0,
-            "box_net_usd": -99,
-            "box_fair_expected_wins": 0.5100000000000003
-          }
-        ],
-        "from_draw": "2026-11-02T18:59:00+00:00",
-        "to_draw": "2026-12-22T04:00:00+00:00",
-        "expected_matches": 0.3,
-        "note": "Chronological rolling test, uses earlier draws only. Digit games now report complete Any Order (Box) matches, distinct permutation counts, and hypothetical $1 Any Order payout/net; these are paper comparisons, not purchased wagers. Box payouts exclude FIREBALL, Combo, and 50/50. A ticket with all digits identical is not a valid Box play. Other games still use their own full-draw exact rules. Partial positions are never a win."
-      },
-      "frequency_check": {
-        "trials": 1000,
-        "draws": 200,
-        "statistic": 13.299999999999999,
-        "p_value": 0.17082917082917082,
-        "note": "Tests aggregate number-frequency dispersion against fair simulated draws. A small p-value is a reason to investigate data quality, not a prediction or proof of bias. Multiple tests can produce small p-values by chance."
-      }
-    },
-    {
-      "game": "pick4",
-      "backtest": {
-        "results": [
-          {
-            "method": "random",
-            "draws": 100,
-            "tickets": 100,
-            "exact": 0,
-            "average_matches": 0.48,
-            "ci95": [
-              0.3539280564538844,
-              0.6060719435461155
-            ],
-            "bonus_matches": 0,
-            "box_wins": 0,
-            "box_tickets": 100,
-            "box_spend_usd": 100,
-            "box_payout_usd": 0,
-            "box_net_usd": -100,
             "box_fair_expected_wins": 0.17400000000000035
           },
           {
@@ -136,10 +136,10 @@
             "draws": 100,
             "tickets": 100,
             "exact": 0,
-            "average_matches": 0.48,
+            "average_matches": 0.31,
             "ci95": [
-              0.3508868102881206,
-              0.6091131897118793
+              0.20690573892467795,
+              0.41309426107532204
             ],
             "bonus_matches": 0,
             "box_wins": 0,
@@ -154,10 +154,10 @@
             "draws": 100,
             "tickets": 100,
             "exact": 0,
-            "average_matches": 0.45,
+            "average_matches": 0.34,
             "ci95": [
-              0.32737632505684044,
-              0.5726236749431596
+              0.24261567130822603,
+              0.437384328691774
             ],
             "bonus_matches": 0,
             "box_wins": 0,
@@ -165,17 +165,17 @@
             "box_spend_usd": 100,
             "box_payout_usd": 0,
             "box_net_usd": -100,
-            "box_fair_expected_wins": 0.1656000000000003
+            "box_fair_expected_wins": 0.17280000000000031
           },
           {
             "method": "cold",
             "draws": 100,
             "tickets": 100,
             "exact": 0,
-            "average_matches": 0.48,
+            "average_matches": 0.31,
             "ci95": [
-              0.3539280564538844,
-              0.6060719435461155
+              0.20690573892467795,
+              0.41309426107532204
             ],
             "bonus_matches": 0,
             "box_wins": 0,
@@ -190,10 +190,10 @@
             "draws": 100,
             "tickets": 100,
             "exact": 0,
-            "average_matches": 0.47,
+            "average_matches": 0.31,
             "ci95": [
-              0.33798903626798815,
-              0.6020109637320118
+              0.21074101623235375,
+              0.40925898376764624
             ],
             "bonus_matches": 0,
             "box_wins": 0,
@@ -201,19 +201,19 @@
             "box_spend_usd": 100,
             "box_payout_usd": 0,
             "box_net_usd": -100,
-            "box_fair_expected_wins": 0.17220000000000033
+            "box_fair_expected_wins": 0.1698000000000003
           }
         ],
-        "from_draw": "2026-11-02T18:59:00+00:00",
-        "to_draw": "2026-12-22T04:00:00+00:00",
+        "from_draw": "2026-11-03T04:00:00+00:00",
+        "to_draw": "2026-12-22T18:59:00+00:00",
         "expected_matches": 0.4,
         "note": "Chronological rolling test, uses earlier draws only. Digit games now report complete Any Order (Box) matches, distinct permutation counts, and hypothetical $1 Any Order payout/net; these are paper comparisons, not purchased wagers. Box payouts exclude FIREBALL, Combo, and 50/50. A ticket with all digits identical is not a valid Box play. Other games still use their own full-draw exact rules. Partial positions are never a win."
       },
       "frequency_check": {
         "trials": 1000,
         "draws": 200,
-        "statistic": 4.05,
-        "p_value": 0.9100899100899101,
+        "statistic": 3.75,
+        "p_value": 0.9250749250749251,
         "note": "Tests aggregate number-frequency dispersion against fair simulated draws. A small p-value is a reason to investigate data quality, not a prediction or proof of bias. Multiple tests can produce small p-values by chance."
       }
     },
@@ -226,10 +226,10 @@
             "draws": 100,
             "tickets": 100,
             "exact": 0,
-            "average_matches": 0.54,
+            "average_matches": 0.41,
             "ci95": [
-              0.3995436931233982,
-              0.6804563068766019
+              0.2914960666381819,
+              0.528503933361818
             ],
             "bonus_matches": 0,
             "box_wins": 0,
@@ -244,10 +244,10 @@
             "draws": 100,
             "tickets": 100,
             "exact": 0,
-            "average_matches": 0.56,
+            "average_matches": 0.38,
             "ci95": [
-              0.41707887885729816,
-              0.702921121142702
+              0.27289969961090516,
+              0.48710030038909485
             ],
             "bonus_matches": 0,
             "box_wins": 0,
@@ -255,17 +255,17 @@
             "box_spend_usd": 100,
             "box_payout_usd": 0,
             "box_net_usd": -100,
-            "box_fair_expected_wins": 0.0690000000000001
+            "box_fair_expected_wins": 0.0696000000000001
           },
           {
             "method": "recent",
             "draws": 100,
             "tickets": 100,
             "exact": 0,
-            "average_matches": 0.66,
+            "average_matches": 0.39,
             "ci95": [
-              0.5068557476749388,
-              0.8131442523250613
+              0.27549285938193524,
+              0.5045071406180648
             ],
             "bonus_matches": 0,
             "box_wins": 0,
@@ -273,17 +273,17 @@
             "box_spend_usd": 100,
             "box_payout_usd": 0,
             "box_net_usd": -100,
-            "box_fair_expected_wins": 0.07675000000000014
+            "box_fair_expected_wins": 0.07760000000000011
           },
           {
             "method": "cold",
             "draws": 100,
             "tickets": 100,
             "exact": 0,
-            "average_matches": 0.56,
+            "average_matches": 0.44,
             "ci95": [
-              0.41438912239544856,
-              0.7056108776045515
+              0.31755049525571283,
+              0.5624495047442872
             ],
             "bonus_matches": 0,
             "box_wins": 0,
@@ -291,17 +291,17 @@
             "box_spend_usd": 100,
             "box_payout_usd": 0,
             "box_net_usd": -100,
-            "box_fair_expected_wins": 0.07220000000000011
+            "box_fair_expected_wins": 0.07250000000000012
           },
           {
             "method": "ensemble",
             "draws": 100,
             "tickets": 100,
             "exact": 0,
-            "average_matches": 0.6,
+            "average_matches": 0.41,
             "ci95": [
-              0.4424100705673555,
-              0.7575899294326445
+              0.2914960666381819,
+              0.528503933361818
             ],
             "bonus_matches": 0,
             "box_wins": 0,
@@ -309,19 +309,19 @@
             "box_spend_usd": 100,
             "box_payout_usd": 0,
             "box_net_usd": -100,
-            "box_fair_expected_wins": 0.07700000000000015
+            "box_fair_expected_wins": 0.07580000000000013
           }
         ],
-        "from_draw": "2026-11-02T18:59:00+00:00",
-        "to_draw": "2026-12-22T04:00:00+00:00",
+        "from_draw": "2026-11-03T04:00:00+00:00",
+        "to_draw": "2026-12-22T18:59:00+00:00",
         "expected_matches": 0.5,
         "note": "Chronological rolling test, uses earlier draws only. Digit games now report complete Any Order (Box) matches, distinct permutation counts, and hypothetical $1 Any Order payout/net; these are paper comparisons, not purchased wagers. Box payouts exclude FIREBALL, Combo, and 50/50. A ticket with all digits identical is not a valid Box play. Other games still use their own full-draw exact rules. Partial positions are never a win."
       },
       "frequency_check": {
         "trials": 1000,
         "draws": 200,
-        "statistic": 4.16,
-        "p_value": 0.9050949050949051,
+        "statistic": 3.74,
+        "p_value": 0.929070929070929,
         "note": "Tests aggregate number-frequency dispersion against fair simulated draws. A small p-value is a reason to investigate data quality, not a prediction or proof of bias. Multiple tests can produce small p-values by chance."
       }
     },
