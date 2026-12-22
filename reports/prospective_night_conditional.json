@@ -2186,7 +2186,23 @@
             ]
           ]
         },
-        "result": null
+        "result": {
+          "official_numbers": [
+            2,
+            0,
+            7
+          ],
+          "graded_utc": "2026-12-22T07:40:46.217062+00:00",
+          "accuracy": {
+            "model_box_wins": 0,
+            "random_box_wins": 0,
+            "model_paper_net_usd": -3,
+            "random_paper_net_usd": -3,
+            "model_fair_expected_box_wins": 0.018000000000000002,
+            "random_fair_expected_box_wins": 0.018000000000000002,
+            "model_log_gain_vs_fair": 0.0
+          }
+        }
       }
     ],
     "pick4": [
@@ -4531,7 +4547,24 @@
             ]
           ]
         },
-        "result": null
+        "result": {
+          "official_numbers": [
+            1,
+            3,
+            7,
+            3
+          ],
+          "graded_utc": "2026-12-22T07:40:46.217062+00:00",
+          "accuracy": {
+            "model_box_wins": 0,
+            "random_box_wins": 0,
+            "model_paper_net_usd": -3,
+            "random_paper_net_usd": -3,
+            "model_fair_expected_box_wins": 0.0072,
+            "random_fair_expected_box_wins": 0.0072,
+            "model_log_gain_vs_fair": 0.0
+          }
+        }
       }
     ],
     "pick5": [
@@ -7035,9 +7068,27 @@
             ]
           ]
         },
-        "result": null
+        "result": {
+          "official_numbers": [
+            5,
+            8,
+            8,
+            4,
+            0
+          ],
+          "graded_utc": "2026-12-22T07:40:46.217062+00:00",
+          "accuracy": {
+            "model_box_wins": 0,
+            "random_box_wins": 0,
+            "model_paper_net_usd": -3,
+            "random_paper_net_usd": -3,
+            "model_fair_expected_box_wins": 0.0036,
+            "random_fair_expected_box_wins": 0.0036,
+            "model_log_gain_vs_fair": 0.0
+          }
+        }
       }
     ]
   },
-  "last_run_utc": "2026-12-22T02:47:17.813452+00:00"
+  "last_run_utc": "2026-12-22T07:40:46.217062+00:00"
 }
