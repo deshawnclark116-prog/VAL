@@ -15,18 +15,18 @@ Exact-order overlaps are diagnostic, not Straight wagers.
 
 | Game | Settled draws | Model BOX wins | Control BOX wins | Model $1 paper net | Control $1 paper net | Exact model | Exact control | Anytime evidence gate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| pick3 | 52 | 0 | 0 | $-156 | $-156 | 0 | 0 | No |
+| pick3 | 53 | 0 | 0 | $-159 | $-159 | 0 | 0 | No |
 
-Latest frozen target for pick3: 2026-12-23 Night (saved 2026-12-23T19:39:08.007822+00:00).
-Model top digit: 2; candidates: 206, 062, 620; independently seeded controls: 120, 895, 914.
-| pick4 | 52 | 0 | 0 | $-156 | $-156 | 0 | 0 | No |
+Latest frozen target for pick3: 2026-12-24 Night (saved 2026-12-24T19:36:42.100544+00:00).
+Model top digit: 2; candidates: 206, 062, 620; independently seeded controls: 068, 777, 282.
+| pick4 | 53 | 0 | 0 | $-159 | $-159 | 0 | 0 | No |
 
-Latest frozen target for pick4: 2026-12-23 Night (saved 2026-12-23T19:39:08.007822+00:00).
-Model top digit: 9; candidates: 9479, 4794, 7947; independently seeded controls: 4369, 8241, 1794.
-| pick5 | 52 | 0 | 0 | $-156 | $-156 | 0 | 0 | No |
+Latest frozen target for pick4: 2026-12-24 Night (saved 2026-12-24T19:36:42.100544+00:00).
+Model top digit: 9; candidates: 9479, 4794, 7947; independently seeded controls: 1763, 7476, 5048.
+| pick5 | 53 | 0 | 0 | $-159 | $-159 | 0 | 0 | No |
 
-Latest frozen target for pick5: 2026-12-23 Night (saved 2026-12-23T19:39:08.007822+00:00).
-Model top digit: 5; candidates: 54054, 40540, 05405; independently seeded controls: 25139, 58065, 02876.
+Latest frozen target for pick5: 2026-12-24 Night (saved 2026-12-24T19:36:42.100544+00:00).
+Model top digit: 5; candidates: 54954, 49549, 95495; independently seeded controls: 64181, 30953, 89729.
 
 Fair e-value evidence threshold is log(60) with a
 three-game union-bound allocation; it begins at the first
