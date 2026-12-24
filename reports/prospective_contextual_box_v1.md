@@ -9,15 +9,15 @@ partial digit or position matches are never scored as hits.
 
 | Game | Actual future draws graded | New complete Box wins | Fair random complete Box wins | Proper mean full-outcome log gain |
 | --- | ---: | ---: | ---: | ---: |
-| pick3 | 46 | 2 | 0 | +0.003108 |
+| pick3 | 47 | 2 | 0 | +0.003636 |
 
-Frozen pick3 2026-12-23 Night at 2026-12-23T19:39:56.875854+00:00: [[2, 7, 9], [2, 6, 7], [2, 4, 7]] (controls [[1, 2, 7], [1, 5, 8], [3, 7, 9]])
-| pick4 | 46 | 0 | 0 | -0.003245 |
+Frozen pick3 2026-12-24 Night at 2026-12-24T19:37:29.625966+00:00: [[2, 6, 7], [2, 7, 9], [2, 4, 7]] (controls [[0, 3, 4], [3, 4, 8], [4, 6, 9]])
+| pick4 | 47 | 0 | 0 | -0.003185 |
 
-Frozen pick4 2026-12-23 Night at 2026-12-23T19:39:56.875854+00:00: [[3, 4, 6, 8], [0, 3, 4, 8], [2, 3, 4, 8]] (controls [[2, 4, 6, 8], [2, 4, 7, 8], [5, 7, 8, 9]])
-| pick5 | 46 | 0 | 0 | -0.002514 |
+Frozen pick4 2026-12-24 Night at 2026-12-24T19:37:29.625966+00:00: [[3, 4, 6, 8], [3, 4, 6, 9], [1, 3, 4, 6]] (controls [[1, 2, 3, 7], [1, 3, 4, 5], [1, 6, 7, 8]])
+| pick5 | 47 | 0 | 0 | -0.002593 |
 
-Frozen pick5 2026-12-23 Night at 2026-12-23T19:39:56.875854+00:00: [[2, 3, 4, 5, 7], [0, 2, 3, 4, 5], [0, 3, 4, 5, 7]] (controls [[0, 1, 3, 5, 6], [2, 3, 4, 7, 9], [3, 4, 6, 7, 9]])
+Frozen pick5 2026-12-24 Night at 2026-12-24T19:37:29.625966+00:00: [[0, 3, 5, 7, 9], [0, 2, 3, 5, 7], [0, 2, 3, 5, 9]] (controls [[0, 1, 6, 7, 9], [1, 2, 4, 5, 8], [2, 3, 5, 8, 9]])
 
 These predictions cannot be retroactively rewritten;
 only new future official results settle the previously frozen
