@@ -4923,6 +4923,107 @@
           "model_fair_full_box_coverage": 0.018000000000000006,
           "control_fair_full_box_coverage": 0.018000000000000006
         },
+        "result": {
+          "official_numbers": [
+            7,
+            9,
+            8
+          ],
+          "official_fireball": 1,
+          "graded_utc": "2026-12-25T19:23:44.379449+00:00",
+          "accuracy": {
+            "model_box_wins": 0,
+            "control_box_wins": 0,
+            "model_box_paper_net_usd": -3,
+            "control_box_paper_net_usd": -3,
+            "model_box_fair_expected_wins": 0.018000000000000002,
+            "control_box_fair_expected_wins": 0.018000000000000002,
+            "top1_position_matches": 0,
+            "top3_position_matches": 0,
+            "total_positions": 3,
+            "mean_log_gain_vs_fair": -0.010597646882448686,
+            "model_ticket_max_position_matches": 0,
+            "control_ticket_max_position_matches": 1,
+            "model_at_least_one_position": false,
+            "control_at_least_one_position": true,
+            "model_at_least_two_on_single_ticket": false,
+            "control_at_least_two_on_single_ticket": false,
+            "model_exact": 0,
+            "control_exact": 0
+          }
+        }
+      },
+      {
+        "id": "eb68a85025cc9dfa",
+        "created_utc": "2026-12-25T19:23:44.379449+00:00",
+        "version": "val_pooled_full_box_future_v2",
+        "target": {
+          "game": "pick3",
+          "date": "2026-12-25",
+          "stream": "Night",
+          "draw_at_utc": "2026-12-26T04:00:00+00:00",
+          "wagers_close_utc": "2026-12-26T03:45:00+00:00"
+        },
+        "forecast": {
+          "training_size": 23832,
+          "training_latest_date": "2026-12-25",
+          "probability_by_digit": [
+            0.10138029509757258,
+            0.09881009043312708,
+            0.10356972870061876,
+            0.09938124702522608,
+            0.1,
+            0.09728700618752975,
+            0.10052356020942409,
+            0.10042836744407425,
+            0.09852451213707758,
+            0.10009519276534984
+          ],
+          "best_position_digit": 2,
+          "top_three_digits": [
+            2,
+            0,
+            6
+          ],
+          "model_tickets": [
+            [
+              0,
+              2,
+              6
+            ],
+            [
+              0,
+              2,
+              7
+            ],
+            [
+              0,
+              2,
+              9
+            ]
+          ],
+          "uniform_coverage_controls": [
+            [
+              1,
+              3,
+              7
+            ],
+            [
+              1,
+              3,
+              8
+            ],
+            [
+              2,
+              4,
+              8
+            ]
+          ],
+          "model_predicted_full_box_coverage": 0.018965841530373145,
+          "control_predicted_full_box_coverage": 0.017844642684180408,
+          "model_fair_full_box_coverage": 0.018000000000000006,
+          "control_fair_full_box_coverage": 0.018000000000000006
+        },
         "result": null
       }
     ],
@@ -10185,6 +10286,114 @@
           ],
           "model_predicted_full_box_coverage": 0.007491130311413886,
           "control_predicted_full_box_coverage": 0.0073211270411015945,
+          "model_fair_full_box_coverage": 0.0072000000000000015,
+          "control_fair_full_box_coverage": 0.0072000000000000015
+        },
+        "result": {
+          "official_numbers": [
+            0,
+            6,
+            4,
+            0
+          ],
+          "official_fireball": 4,
+          "graded_utc": "2026-12-25T19:23:44.379449+00:00",
+          "accuracy": {
+            "model_box_wins": 0,
+            "control_box_wins": 0,
+            "model_box_paper_net_usd": -3,
+            "control_box_paper_net_usd": -3,
+            "model_box_fair_expected_wins": 0.0072,
+            "control_box_fair_expected_wins": 0.0072,
+            "top1_position_matches": 0,
+            "top3_position_matches": 1,
+            "total_positions": 4,
+            "mean_log_gain_vs_fair": 0.004512355451133487,
+            "model_ticket_max_position_matches": 1,
+            "control_ticket_max_position_matches": 1,
+            "model_at_least_one_position": true,
+            "control_at_least_one_position": true,
+            "model_at_least_two_on_single_ticket": false,
+            "control_at_least_two_on_single_ticket": false,
+            "model_exact": 0,
+            "control_exact": 0
+          }
+        }
+      },
+      {
+        "id": "2023b19c172e02c5",
+        "created_utc": "2026-12-25T19:23:44.379449+00:00",
+        "version": "val_pooled_full_box_future_v2",
+        "target": {
+          "game": "pick4",
+          "date": "2026-12-25",
+          "stream": "Night",
+          "draw_at_utc": "2026-12-26T04:00:00+00:00",
+          "wagers_close_utc": "2026-12-26T03:45:00+00:00"
+        },
+        "forecast": {
+          "training_size": 23098,
+          "training_latest_date": "2026-12-25",
+          "probability_by_digit": [
+            0.09935737236701178,
+            0.09803641556586934,
+            0.09964298464833987,
+            0.10067832916815424,
+            0.10121385219564441,
+            0.09785790789003927,
+            0.10060692609782221,
+            0.10064262763298822,
+            0.10042841842199214,
+            0.10153516601213852
+          ],
+          "best_position_digit": 9,
+          "top_three_digits": [
+            9,
+            4,
+            3
+          ],
+          "model_tickets": [
+            [
+              3,
+              4,
+              7,
+              9
+            ],
+            [
+              3,
+              4,
+              6,
+              9
+            ],
+            [
+              4,
+              6,
+              7,
+              9
+            ]
+          ],
+          "uniform_coverage_controls": [
+            [
+              0,
+              3,
+              4,
+              6
+            ],
+            [
+              1,
+              3,
+              4,
+              5
+            ],
+            [
+              4,
+              6,
+              7,
+              9
+            ]
+          ],
+          "model_predicted_full_box_coverage": 0.007494675779266934,
+          "control_predicted_full_box_coverage": 0.007288210414765969,
           "model_fair_full_box_coverage": 0.0072000000000000015,
           "control_fair_full_box_coverage": 0.0072000000000000015
         },
@@ -15795,9 +16004,124 @@
           "model_fair_full_box_coverage": 0.0036000000000000016,
           "control_fair_full_box_coverage": 0.0036000000000000016
         },
+        "result": {
+          "official_numbers": [
+            5,
+            2,
+            7,
+            2,
+            3
+          ],
+          "official_fireball": 5,
+          "graded_utc": "2026-12-25T19:23:44.379449+00:00",
+          "accuracy": {
+            "model_box_wins": 0,
+            "control_box_wins": 0,
+            "model_box_paper_net_usd": -3,
+            "control_box_paper_net_usd": -3,
+            "model_box_fair_expected_wins": 0.0036,
+            "control_box_fair_expected_wins": 0.0036,
+            "top1_position_matches": 1,
+            "top3_position_matches": 1,
+            "total_positions": 5,
+            "mean_log_gain_vs_fair": -0.0007090120663768573,
+            "model_ticket_max_position_matches": 0,
+            "control_ticket_max_position_matches": 1,
+            "model_at_least_one_position": false,
+            "control_at_least_one_position": true,
+            "model_at_least_two_on_single_ticket": false,
+            "control_at_least_two_on_single_ticket": false,
+            "model_exact": 0,
+            "control_exact": 0
+          }
+        }
+      },
+      {
+        "id": "467b2833594e3991",
+        "created_utc": "2026-12-25T19:23:44.379449+00:00",
+        "version": "val_pooled_full_box_future_v2",
+        "target": {
+          "game": "pick5",
+          "date": "2026-12-25",
+          "stream": "Night",
+          "draw_at_utc": "2026-12-26T04:00:00+00:00",
+          "wagers_close_utc": "2026-12-26T03:45:00+00:00"
+        },
+        "forecast": {
+          "training_size": 2599,
+          "training_latest_date": "2026-12-25",
+          "probability_by_digit": [
+            0.10002173440556401,
+            0.09910888937187567,
+            0.09876113888285155,
+            0.09915235818300369,
+            0.1002825472723321,
+            0.10380352097370137,
+            0.09928276461638774,
+            0.09980439034992393,
+            0.0997174527276679,
+            0.10006520321669202
+          ],
+          "best_position_digit": 5,
+          "top_three_digits": [
+            5,
+            4,
+            9
+          ],
+          "model_tickets": [
+            [
+              0,
+              4,
+              5,
+              7,
+              9
+            ],
+            [
+              0,
+              4,
+              5,
+              8,
+              9
+            ],
+            [
+              4,
+              5,
+              7,
+              8,
+              9
+            ]
+          ],
+          "uniform_coverage_controls": [
+            [
+              0,
+              1,
+              3,
+              7,
+              9
+            ],
+            [
+              0,
+              1,
+              5,
+              6,
+              9
+            ],
+            [
+              2,
+              6,
+              7,
+              8,
+              9
+            ]
+          ],
+          "model_predicted_full_box_coverage": 0.0037385240837779256,
+          "control_predicted_full_box_coverage": 0.003576473025904193,
+          "model_fair_full_box_coverage": 0.0036000000000000016,
+          "control_fair_full_box_coverage": 0.0036000000000000016
+        },
         "result": null
       }
     ]
   },
-  "last_run_utc": "2026-12-25T03:15:55.796716+00:00"
+  "last_run_utc": "2026-12-25T19:23:44.379449+00:00"
 }
