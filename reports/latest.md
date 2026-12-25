@@ -1,6 +1,6 @@
 # VAL next-draw report
 
-Updated: 2026-12-24T18:28:37.288145-05:00 · Eastern time
+Updated: 2026-12-25T01:05:35.984531-05:00 · Eastern time
 
 Paper picks for research. These weights are not proven winning probabilities.
 
@@ -14,13 +14,13 @@ Picks use previous completed results from ALL sessions of the same game: today's
 
 | Game | Target draw (ET) | Session | Batch | One prediction | Latest result used (ET) | Latest winning numbers used |
 | --- | --- | --- | --- | --- | --- | --- |
-| Pick 3 | 2026-12-24T23:00:00-05:00 | Night | #402 | **Paper:** `5 7 9` | 2026-12-24T13:59:00-05:00 | `5 6 8` (Day) |
-| Pick 4 | 2026-12-24T23:00:00-05:00 | Night | #403 | **Paper:** `1 2 5 6` | 2026-12-24T13:59:00-05:00 | `9 3 5 2` (Day) |
-| Pick 5 | 2026-12-24T23:00:00-05:00 | Night | #404 | **Paper:** `0 2 3 5 9` | 2026-12-24T13:59:00-05:00 | `2 0 7 8 4` (Day) |
-| Cash 5 | 2026-12-24T23:00:00-05:00 | Main | #398 | **Primary:** `9 12 14 21 43` | 2026-12-23T23:00:00-05:00 | `17 19 28 29 34` (Main) |
+| Pick 3 | 2026-12-25T13:59:00-05:00 | Day | #405 | **Paper:** `6 8 9` | 2026-12-24T23:00:00-05:00 | `7 9 8` (Night) |
+| Pick 4 | 2026-12-25T13:59:00-05:00 | Day | #406 | **Paper:** `0 1 5 6` | 2026-12-24T23:00:00-05:00 | `0 6 4 0` (Night) |
+| Pick 5 | 2026-12-25T13:59:00-05:00 | Day | #407 | **Paper:** `0 2 3 7 9` | 2026-12-24T23:00:00-05:00 | `5 2 7 2 3` (Night) |
+| Cash 5 | 2026-12-25T23:00:00-05:00 | Main | #408 | **Primary:** `3 8 19 34 44` | 2026-12-24T23:00:00-05:00 | `12 16 17 19 26` (Main) |
 | Powerball | 2026-12-26T22:59:00-05:00 | Main | #399 | **Primary:** `4 21 50 60 65 + 6` | 2026-12-23T22:59:00-05:00 | `31 41 46 55 64 + 19` (Main) |
 | Mega Millions | 2026-12-25T23:00:00-05:00 | Main | #390 | **Primary:** `10 38 45 52 62 + 21` | 2026-12-22T23:00:00-05:00 | `13 17 20 32 50 + 20` (Main) |
-| Millionaire for Life | 2026-12-24T23:15:00-05:00 | Main | #400 | **Primary:** `24 30 35 40 46 + 3` | 2026-12-23T23:15:00-05:00 | `4 8 36 38 58 + 1` (Main) |
+| Millionaire for Life | 2026-12-25T23:15:00-05:00 | Main | #409 | **Primary:** `8 19 46 47 53 + 2` | 2026-12-24T23:15:00-05:00 | `5 12 25 46 49 + 4` (Main) |
 | Bank a Million | 2026-12-26T23:00:00-05:00 | Main | #401 | **Primary:** `2 7 13 16 22 33` | 2026-12-23T23:00:00-05:00 | `15 19 20 22 25 28` (Main) |
 
 ## Complete Any Order (Box) results — PRIMARY METRIC
@@ -31,9 +31,9 @@ Payout and net are **hypothetical** $1 Any Order paper-wagers using published no
 
 | Digit game | Settled batches | Model Box wins | Control Box wins | Model Straight | Control Straight | Model paper net | Control paper net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Pick 3 | 82 | 0 | 0 | 0 | 0 | $-82 | $-82 |
-| Pick 4 | 82 | 2 | 0 | 1 | 0 | $318 | $-82 |
-| Pick 5 | 82 | 0 | 0 | 0 | 0 | $-82 | $-82 |
+| Pick 3 | 83 | 0 | 0 | 0 | 0 | $-83 | $-83 |
+| Pick 4 | 83 | 2 | 0 | 1 | 0 | $317 | $-83 |
+| Pick 5 | 83 | 0 | 0 | 0 | 0 | $-83 | $-83 |
 
 ## Fallback watch — one original ticket per drawing
 
@@ -42,23 +42,23 @@ Only settled Pick 3/4/5 batches explicitly tagged as a no-signal fallback are in
 | Game | Fallback formula | Settled picks | Box wins | Random-control wins | Fair expected Box wins |
 | --- | --- | ---: | ---: | ---: | ---: |
 | Pick 3 | `digit_box_v3` | 1 | 0 | 0 | 0.0060 |
-| Pick 3 | `digit_box_v4` | 62 | 0 | 0 | 0.3720 |
+| Pick 3 | `digit_box_v4` | 63 | 0 | 0 | 0.3780 |
 | Pick 3 | `digit_conditional_v2` | 4 | 0 | 0 | 0.0240 |
 | Pick 4 | `digit_box_v3` | 1 | 0 | 0 | 0.0024 |
-| Pick 4 | `digit_box_v4` | 62 | 2 | 0 | 0.1488 |
+| Pick 4 | `digit_box_v4` | 63 | 2 | 0 | 0.1512 |
 | Pick 4 | `digit_conditional_v2` | 4 | 0 | 0 | 0.0060 |
 | Pick 5 | `digit_box_v3` | 1 | 0 | 0 | 0.0012 |
-| Pick 5 | `digit_box_v4` | 62 | 0 | 0 | 0.0744 |
+| Pick 5 | `digit_box_v4` | 63 | 0 | 0 | 0.0756 |
 | Pick 5 | `digit_conditional_v2` | 4 | 0 | 0 | 0.0042 |
 
 ## Other game results
 
 | Game | Settled batches | Model tickets | Model exact hits | Random tickets | Random exact hits |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Cash 5 | 43 | 43 | 0 | 43 | 0 |
+| Cash 5 | 44 | 44 | 0 | 44 | 0 |
 | Powerball | 19 | 19 | 0 | 19 | 0 |
 | Mega Millions | 13 | 13 | 0 | 13 | 0 |
-| Millionaire for Life | 43 | 43 | 0 | 43 | 0 |
+| Millionaire for Life | 44 | 44 | 0 | 44 | 0 |
 | Bank a Million | 13 | 13 | 0 | 13 | 0 |
 | Cash Pop | 18 | 18 | 3 | 18 | 3 |
 
@@ -70,13 +70,13 @@ Pending batches: 9. This report retains the original saved picks and controls; n
 
 | Game (all sessions) | Ensemble full Box wins | Random full Box wins | Ensemble exact wins | Random exact wins | Frequency p-value |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Pick 3 | 1 | 0 | 0 | 0 | 0.1958 |
+| Pick 3 | 2 | 2 | 0 | 0 | 0.2478 |
 | Pick 4 | 0 | 0 | 0 | 0 | 0.8921 |
-| Pick 5 | 0 | 0 | 0 | 0 | 0.9311 |
-| Cash 5 | — | — | 0 | 0 | 0.8472 |
+| Pick 5 | 0 | 0 | 0 | 0 | 0.8961 |
+| Cash 5 | — | — | 0 | 0 | 0.8302 |
 | Powerball | — | — | 0 | 0 | 0.7033 |
 | Mega Millions | — | — | 0 | 0 | 0.1668 |
-| Millionaire for Life | — | — | 0 | 0 | 0.7063 |
+| Millionaire for Life | — | — | 0 | 0 | 0.7433 |
 | Bank a Million | — | — | 0 | 0 | 0.5315 |
 
 Full five-method statistics and simulation details: [analysis.json](analysis.json).
@@ -89,4 +89,4 @@ Nine recurring games update from Virginia Lottery official downloads. Same-day P
 
 ### Update / analysis failures
 
-- Cash Pop: Waiting for latest completed Rush Hour result (2026-12-24T17:00:00-05:00); new picks withheld
+- Cash Pop: Waiting for latest completed After Hours result (2026-12-24T23:59:00-05:00); new picks withheld
