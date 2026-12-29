@@ -11,6 +11,15 @@ A full Any Order hit requires all digits including repetitions.
 | pick4 | 28 | 0 | 0 | $-84 | $-84 | 0 | +0.000000 |
 | pick5 | 28 | 0 | 0 | $-84 | $-84 | 0 | +0.000000 |
 
+Latest frozen pick3: 2026-12-29 Day; saved 2026-12-29T04:46:36.876742+00:00.
+Model active: No — fair baseline; Box tickets: [[1, 3, 4], [2, 5, 6], [5, 7, 9]]; controls: [[0, 1, 3], [3, 4, 5], [3, 5, 6]].
+
+Latest frozen pick4: 2026-12-29 Day; saved 2026-12-29T04:46:36.876742+00:00.
+Model active: No — fair baseline; Box tickets: [[0, 1, 7, 8], [0, 4, 7, 8], [4, 5, 6, 9]]; controls: [[0, 1, 3, 4], [2, 4, 6, 9], [4, 5, 8, 9]].
+
+Latest frozen pick5: 2026-12-29 Day; saved 2026-12-29T04:46:36.876742+00:00.
+Model active: No — fair baseline; Box tickets: [[0, 1, 3, 5, 8], [0, 2, 3, 4, 5], [1, 3, 5, 6, 8]]; controls: [[0, 1, 2, 3, 6], [0, 1, 2, 6, 9], [2, 5, 6, 7, 9]].
+
 ## Promotion rule
 
 Only new subsequent drawings that were unknown when the model was
