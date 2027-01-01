@@ -1,19 +1,19 @@
 {
-  "generated_at": "2027-01-01T17:28:01.699320+00:00",
+  "generated_at": "2027-01-01T23:41:39.975047+00:00",
   "batches": [
     {
       "game": "pick3",
       "name": "Pick 3",
-      "id": 468,
-      "created": "2027-01-01T08:24:13.828594+00:00",
-      "stream": "Day",
+      "id": 473,
+      "created": "2027-01-01T23:41:39.975047+00:00",
+      "stream": "Night",
       "method": "digit_box_v4",
       "picks": [
         {
           "numbers": [
-            2,
-            6,
-            7
+            4,
+            7,
+            8
           ],
           "bonus": null,
           "rank": 1,
@@ -32,8 +32,8 @@
       "baseline": [
         {
           "numbers": [
-            3,
-            5,
+            1,
+            8,
             9
           ],
           "bonus": null,
@@ -56,14 +56,14 @@
           "active": null,
           "confirmed": false,
           "log_evidence": {
-            "pooled": 1.420030255271537,
-            "position": 1.3848378906464307,
-            "session": -4.79047615679839,
-            "echo": -5.033779370431272
+            "pooled": 1.3518297091252944,
+            "position": 1.2735039736826126,
+            "session": -4.816583539235077,
+            "echo": -5.010810951008748
           },
           "threshold": 7.272398392570047,
           "epoch": 1,
-          "epoch_draws": 592,
+          "epoch_draws": 593,
           "prewarm_draws": 700,
           "anchor": "2024-01-01",
           "formula_revision": "fixed_epoch_evidence_v1",
@@ -74,38 +74,38 @@
         }
       },
       "target": {
-        "at": "2027-01-01T18:59:00+00:00",
-        "stream": "Day"
+        "at": "2027-01-02T04:00:00+00:00",
+        "stream": "Night"
       },
       "training_latest": {
         "game": "pick3",
-        "at": "2027-01-01T04:00:00+00:00",
-        "stream": "Night",
+        "at": "2027-01-01T18:59:00+00:00",
+        "stream": "Day",
         "numbers": [
-          1,
           3,
-          3
+          1,
+          0
         ],
         "bonus": null,
-        "extra": 4,
-        "source": "Virginia Lottery official download"
+        "extra": 0,
+        "source": "Virginia Lottery latest-result page"
       },
       "result": null
     },
     {
       "game": "pick4",
       "name": "Pick 4",
-      "id": 469,
-      "created": "2027-01-01T08:24:13.828594+00:00",
-      "stream": "Day",
+      "id": 474,
+      "created": "2027-01-01T23:41:39.975047+00:00",
+      "stream": "Night",
       "method": "digit_box_v4",
       "picks": [
         {
           "numbers": [
-            1,
+            3,
             4,
-            5,
-            6
+            6,
+            7
           ],
           "bonus": null,
           "rank": 1,
@@ -124,10 +124,10 @@
       "baseline": [
         {
           "numbers": [
-            0,
-            2,
+            1,
             4,
-            8
+            6,
+            9
           ],
           "bonus": null,
           "play_type": "any_order",
@@ -149,14 +149,14 @@
           "active": null,
           "confirmed": false,
           "log_evidence": {
-            "pooled": 0.18698988632291652,
-            "position": -3.6268047090904423,
-            "session": -5.4947204775924545,
-            "echo": -3.7835259286498344
+            "pooled": 0.3054082605488301,
+            "position": -3.696495313520119,
+            "session": -5.631483229412385,
+            "echo": -3.712038024762294
           },
           "threshold": 7.272398392570047,
           "epoch": 1,
-          "epoch_draws": 592,
+          "epoch_draws": 593,
           "prewarm_draws": 700,
           "anchor": "2024-01-01",
           "formula_revision": "fixed_epoch_evidence_v1",
@@ -167,37 +167,37 @@
         }
       },
       "target": {
-        "at": "2027-01-01T18:59:00+00:00",
-        "stream": "Day"
+        "at": "2027-01-02T04:00:00+00:00",
+        "stream": "Night"
       },
       "training_latest": {
         "game": "pick4",
-        "at": "2027-01-01T04:00:00+00:00",
-        "stream": "Night",
+        "at": "2027-01-01T18:59:00+00:00",
+        "stream": "Day",
         "numbers": [
-          2,
-          0,
           5,
-          5
+          0,
+          9,
+          9
         ],
         "bonus": null,
-        "extra": 1,
-        "source": "Virginia Lottery official download"
+        "extra": 0,
+        "source": "Virginia Lottery latest-result page"
       },
       "result": null
     },
     {
       "game": "pick5",
       "name": "Pick 5",
-      "id": 470,
-      "created": "2027-01-01T08:24:13.828594+00:00",
-      "stream": "Day",
+      "id": 475,
+      "created": "2027-01-01T23:41:39.975047+00:00",
+      "stream": "Night",
       "method": "digit_box_v4",
       "picks": [
         {
           "numbers": [
-            3,
-            5,
+            1,
+            4,
             6,
             8,
             9
@@ -220,7 +220,7 @@
         {
           "numbers": [
             0,
-            4,
+            6,
             7,
             8,
             9
@@ -245,14 +245,14 @@
           "active": null,
           "confirmed": false,
           "log_evidence": {
-            "pooled": -3.455888901405202,
-            "position": -3.9744976367856717,
-            "session": -9.055762933423674,
-            "echo": -17.26103206593516
+            "pooled": -3.4192478364811865,
+            "position": -4.0668728856622405,
+            "session": -9.299157803379213,
+            "echo": -17.18615014149005
           },
           "threshold": 7.272398392570047,
           "epoch": 1,
-          "epoch_draws": 592,
+          "epoch_draws": 593,
           "prewarm_draws": 700,
           "anchor": "2024-01-01",
           "formula_revision": "fixed_epoch_evidence_v1",
@@ -263,23 +263,23 @@
         }
       },
       "target": {
-        "at": "2027-01-01T18:59:00+00:00",
-        "stream": "Day"
+        "at": "2027-01-02T04:00:00+00:00",
+        "stream": "Night"
       },
       "training_latest": {
         "game": "pick5",
-        "at": "2027-01-01T04:00:00+00:00",
-        "stream": "Night",
+        "at": "2027-01-01T18:59:00+00:00",
+        "stream": "Day",
         "numbers": [
-          3,
-          8,
-          8,
+          5,
           7,
-          2
+          1,
+          0,
+          6
         ],
         "bonus": null,
-        "extra": 7,
-        "source": "Virginia Lottery official download"
+        "extra": 8,
+        "source": "Virginia Lottery latest-result page"
       },
       "result": null
     },
@@ -570,7 +570,7 @@
   "failures": [
     {
       "game": "cashpop",
-      "error": "Waiting for latest completed Lunch Break result (2027-01-01T12:00:00-05:00); new picks withheld"
+      "error": "Waiting for latest completed Rush Hour result (2027-01-01T17:00:00-05:00); new picks withheld"
     }
   ]
 }
