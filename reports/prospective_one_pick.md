@@ -1,6 +1,6 @@
 # VAL frozen future-draw one-number test
 
-Latest run (UTC): 2027-01-01T03:57:23.243080+00:00
+Latest run (UTC): 2027-01-02T03:38:09.843588+00:00
 
 **Paper predictions only. No money wagered.**
 Each named method gets one number for the same exact future
@@ -15,15 +15,15 @@ A few hits cannot prove a persistent lottery advantage.
 
 ## Pick3
 
-Draws recorded: 72. Graded: 71. Pending: 1.
+Draws recorded: 73. Graded: 72. Pending: 1.
 
 | Method | Paper picks graded | Straight | Any Order | Fair expected Any Order | Average log-score vs fair |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| random | 71 | 0 | 0 | 0.384 | +0.00000 |
-| position_hot_top_500 | 71 | 0 | 0 | 0.258 | +0.01064 |
-| position_cold_top_30 | 71 | 0 | 0 | 0.331 | -0.00420 |
-| session_hier_sample_500 | 71 | 0 | 0 | 0.360 | -0.03772 |
-| position_cold_sample_1000 | 71 | 0 | 0 | 0.372 | -0.01012 |
+| random | 72 | 0 | 0 | 0.387 | +0.00000 |
+| position_hot_top_500 | 72 | 0 | 0 | 0.264 | +0.00930 |
+| position_cold_top_30 | 72 | 0 | 0 | 0.334 | -0.00475 |
+| session_hier_sample_500 | 72 | 0 | 0 | 0.366 | -0.03920 |
+| position_cold_sample_1000 | 72 | 0 | 0 | 0.378 | -0.00891 |
 
 ### Frozen forecast checked against later draws (diagnostic)
 
@@ -33,29 +33,29 @@ Position matches alone do not constitute prize wins.
 
 | Offset | Matured forecasts | random | position_hot_top_500 | position_cold_top_30 | session_hier_sample_500 | position_cold_sample_1000 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0 | 71 | 9.39% | 9.39% | 6.10% | 12.21% | 12.21% |
-| 1 | 70 | 12.86% | 9.52% | 8.57% | 10.00% | 6.67% |
-| 2 | 70 | 7.14% | 8.57% | 9.52% | 8.57% | 9.05% |
-| 3 | 69 | 10.63% | 12.08% | 9.66% | 13.53% | 10.14% |
-| 5 | 67 | 11.44% | 10.95% | 8.46% | 12.94% | 10.95% |
-| 7 | 66 | 9.09% | 12.12% | 10.10% | 13.13% | 8.59% |
+| 0 | 72 | 9.26% | 9.26% | 6.02% | 12.04% | 12.04% |
+| 1 | 71 | 13.15% | 9.39% | 8.45% | 10.33% | 6.57% |
+| 2 | 71 | 7.51% | 8.45% | 9.39% | 8.92% | 8.92% |
+| 3 | 70 | 10.95% | 11.90% | 9.52% | 13.33% | 10.00% |
+| 5 | 69 | 11.11% | 10.63% | 8.21% | 12.56% | 11.11% |
+| 7 | 67 | 9.45% | 11.94% | 9.95% | 12.94% | 8.46% |
 
 
-Most recent future target: 2026-12-31 Night; created 2026-12-31T20:39:18.750796+00:00.
+Most recent future target: 2027-01-01 Night; created 2027-01-02T03:38:09.843588+00:00.
 
-Precommitted paper numbers: random: 744, position_hot_top_500: 462, position_cold_top_30: 556, session_hier_sample_500: 927, position_cold_sample_1000: 268.
+Precommitted paper numbers: random: 377, position_hot_top_500: 462, position_cold_top_30: 946, session_hier_sample_500: 922, position_cold_sample_1000: 070.
 
 ## Pick4
 
-Draws recorded: 72. Graded: 71. Pending: 1.
+Draws recorded: 73. Graded: 72. Pending: 1.
 
 | Method | Paper picks graded | Straight | Any Order | Fair expected Any Order | Average log-score vs fair |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| random | 71 | 0 | 1 | 0.128 | +0.00000 |
-| position_hot_top_500 | 71 | 0 | 0 | 0.146 | +0.00127 |
-| position_cold_top_30 | 71 | 0 | 0 | 0.109 | -0.02316 |
-| session_hier_sample_500 | 71 | 0 | 1 | 0.119 | -0.00653 |
-| position_cold_sample_1000 | 71 | 0 | 0 | 0.134 | -0.01156 |
+| random | 72 | 0 | 1 | 0.129 | +0.00000 |
+| position_hot_top_500 | 72 | 0 | 0 | 0.148 | -0.00239 |
+| position_cold_top_30 | 72 | 0 | 0 | 0.111 | -0.02436 |
+| session_hier_sample_500 | 72 | 0 | 1 | 0.121 | -0.00917 |
+| position_cold_sample_1000 | 72 | 0 | 0 | 0.136 | -0.00949 |
 
 ### Frozen forecast checked against later draws (diagnostic)
 
@@ -65,29 +65,29 @@ Position matches alone do not constitute prize wins.
 
 | Offset | Matured forecasts | random | position_hot_top_500 | position_cold_top_30 | session_hier_sample_500 | position_cold_sample_1000 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0 | 71 | 10.56% | 10.56% | 8.10% | 11.27% | 8.45% |
-| 1 | 70 | 10.36% | 11.43% | 10.36% | 7.50% | 10.00% |
-| 2 | 70 | 9.29% | 11.43% | 7.14% | 10.00% | 10.71% |
-| 3 | 69 | 9.42% | 11.59% | 10.51% | 8.33% | 8.33% |
-| 5 | 67 | 11.57% | 10.07% | 7.84% | 11.19% | 10.07% |
-| 7 | 66 | 10.98% | 10.98% | 8.71% | 13.26% | 12.12% |
+| 0 | 72 | 10.76% | 10.42% | 7.99% | 11.46% | 8.33% |
+| 1 | 71 | 10.56% | 11.27% | 10.21% | 7.75% | 10.21% |
+| 2 | 71 | 9.15% | 11.27% | 7.04% | 9.86% | 11.27% |
+| 3 | 70 | 9.29% | 11.43% | 10.71% | 8.21% | 8.57% |
+| 5 | 69 | 11.23% | 9.78% | 7.97% | 10.87% | 10.14% |
+| 7 | 67 | 11.57% | 10.82% | 8.58% | 13.81% | 11.94% |
 
 
-Most recent future target: 2026-12-31 Night; created 2026-12-31T20:39:18.750796+00:00.
+Most recent future target: 2027-01-01 Night; created 2027-01-02T03:38:09.843588+00:00.
 
-Precommitted paper numbers: random: 4084, position_hot_top_500: 3948, position_cold_top_30: 5401, session_hier_sample_500: 8645, position_cold_sample_1000: 3489.
+Precommitted paper numbers: random: 1391, position_hot_top_500: 3948, position_cold_top_30: 5461, session_hier_sample_500: 3578, position_cold_sample_1000: 5814.
 
 ## Pick5
 
-Draws recorded: 72. Graded: 71. Pending: 1.
+Draws recorded: 73. Graded: 72. Pending: 1.
 
 | Method | Paper picks graded | Straight | Any Order | Fair expected Any Order | Average log-score vs fair |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| random | 71 | 0 | 0 | 0.054 | +0.00000 |
-| position_hot_top_500 | 71 | 0 | 1 | 0.042 | -0.05378 |
-| position_cold_top_30 | 71 | 0 | 0 | 0.059 | -0.00124 |
-| session_hier_sample_500 | 71 | 0 | 0 | 0.051 | -0.08340 |
-| position_cold_sample_1000 | 71 | 0 | 0 | 0.053 | +0.01093 |
+| random | 72 | 0 | 0 | 0.055 | +0.00000 |
+| position_hot_top_500 | 72 | 0 | 1 | 0.043 | -0.05308 |
+| position_cold_top_30 | 72 | 0 | 0 | 0.060 | -0.00160 |
+| session_hier_sample_500 | 72 | 0 | 0 | 0.052 | -0.07978 |
+| position_cold_sample_1000 | 72 | 0 | 0 | 0.053 | +0.01257 |
 
 ### Frozen forecast checked against later draws (diagnostic)
 
@@ -97,17 +97,17 @@ Position matches alone do not constitute prize wins.
 
 | Offset | Matured forecasts | random | position_hot_top_500 | position_cold_top_30 | session_hier_sample_500 | position_cold_sample_1000 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0 | 71 | 8.45% | 10.42% | 12.96% | 10.42% | 10.99% |
-| 1 | 70 | 9.43% | 11.14% | 9.43% | 12.00% | 13.43% |
-| 2 | 70 | 7.43% | 10.57% | 11.43% | 8.86% | 6.00% |
-| 3 | 69 | 13.04% | 8.41% | 11.01% | 11.30% | 8.99% |
-| 5 | 67 | 10.45% | 8.96% | 12.54% | 10.45% | 8.66% |
-| 7 | 66 | 10.00% | 8.79% | 12.42% | 7.88% | 8.79% |
+| 0 | 72 | 8.33% | 10.28% | 13.06% | 10.56% | 11.11% |
+| 1 | 71 | 9.58% | 11.27% | 9.30% | 11.83% | 13.24% |
+| 2 | 71 | 7.32% | 10.42% | 11.27% | 9.01% | 5.92% |
+| 3 | 70 | 12.86% | 8.57% | 10.86% | 11.14% | 9.14% |
+| 5 | 69 | 10.14% | 8.99% | 12.17% | 10.14% | 8.41% |
+| 7 | 67 | 9.85% | 8.96% | 12.24% | 7.76% | 8.96% |
 
 
-Most recent future target: 2026-12-31 Night; created 2026-12-31T20:39:18.750796+00:00.
+Most recent future target: 2027-01-01 Night; created 2027-01-02T03:38:09.843588+00:00.
 
-Precommitted paper numbers: random: 96156, position_hot_top_500: 40431, position_cold_top_30: 34235, session_hier_sample_500: 44370, position_cold_sample_1000: 44079.
+Precommitted paper numbers: random: 69863, position_hot_top_500: 40431, position_cold_top_30: 75066, session_hier_sample_500: 57401, position_cold_sample_1000: 33674.
 
 ## Reliability
 
